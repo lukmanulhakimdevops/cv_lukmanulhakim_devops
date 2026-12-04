@@ -827,8 +827,7 @@
       overflow-x: auto;
       background: var(--paper);
     }
-    .figure-body svg,
-    .figure-body img.blueprint-svg {
+    .figure-body svg {
       display: block;
       width: 100%;
       min-width: 720px;
@@ -1586,7 +1585,7 @@
     [data-theme="dark"] .map-fallback { background: #181D24; }
     [data-theme="dark"] .media-card img { opacity: 0.93; }
 
-    /* Native Attribute-Mapped Dark Mode for All 7 Unified External/Hydrated Architecture SVGs */
+    /* Native Attribute-Mapped Dark Mode for All 7 Unified Inline Architecture SVGs */
     [data-theme="dark"] .figure-body svg [fill="#FFFFFF"] { fill: #192029; }
     [data-theme="dark"] .figure-body svg [fill="#FAF8F4"] { fill: #131820; }
     [data-theme="dark"] .figure-body svg [fill="#F2EFE9"] { fill: #1C232D; }
@@ -1604,7 +1603,6 @@
     [data-theme="dark"] .figure-body svg [stroke="#245C45"] { stroke: #4DAA82; }
     [data-theme="dark"] .figure-body svg [stroke="#8C3B19"] { stroke: #CE7C58; }
     [data-theme="dark"] .figure-body svg [stroke="#FFFFFF"] { stroke: #192029; }
-    [data-theme="dark"] .figure-body img.blueprint-svg { filter: invert(0.91) hue-rotate(180deg); }
 
     /* Unified Editorial Justification Across All Prose & Narrative Blocks */
     .dossier-disclaimer,
@@ -1944,7 +1942,220 @@
             <span>LOW-TRAFFIC FIRST &middot; ECONOMIC OFF-RAMP &middot; ANTI-SELF-CERT RACI</span>
           </div>
           <div class="figure-body">
-            <img class="blueprint-svg" src="./assets/blueprints/fig-0-1-unified-migration-methodology.svg" data-svg-src="./assets/blueprints/fig-0-1-unified-migration-methodology.svg" alt="Unified Cloud Modernization Methodology Blueprint combining 3-Stage Migration Economics and Economic Off-Ramp, Closed-Loop Day-0 Landing Zone to 24-72h Soak and Legacy Decommission Lifecycle, Wave 0 through Wave 3 Progressive Endpoint Cutover with Split-State Data Bridge, Illustrative 3-Year TCO/BEP Curve with Migration Bubble Cost, and ISO 31000, IEC 60812 FMEA, IEC 61025 FTA, and ISO/IEC 20000-1 Anchors" width="920" height="712" loading="eager">
+            <svg viewBox="0 0 920 712" role="img" aria-label="Unified Cloud Modernization Methodology Blueprint combining 3-Stage Migration Economics and Economic Off-Ramp, Closed-Loop Day-0 Landing Zone to 24-72h Soak and Legacy Decommission Lifecycle, Wave 0 through Wave 3 Progressive Endpoint Cutover with Split-State Data Bridge, Illustrative 3-Year TCO/BEP Curve with Migration Bubble Cost, and ISO 31000, IEC 60812 FMEA, IEC 61025 FTA, and ISO/IEC 20000-1 Anchors">
+  <defs>
+    <marker id="ink-arr-0m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B4965"/>
+    </marker>
+    <marker id="ink-arr-0mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#245C45"/>
+    </marker>
+    <marker id="ink-arr-0mr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8C3B19"/>
+    </marker>
+  </defs>
+
+  <!-- BAND 1: MIGRATION ECONOMICS FIRST (3-STAGE + ECONOMIC OFF-RAMP) -->
+  <rect x="12" y="10" width="896" height="148" rx="4" fill="#FAF8F4" stroke="#C6C0B4" stroke-width="1.2"/>
+  <text x="24" y="28" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="8.7" font-weight="600">1. MIGRATION ECONOMICS FIRST (7 Rs): 3-STAGE PROGRESSION &amp; ECONOMIC OFF-RAMP (NO FORCED BIG-BANG REWRITE)</text>
+
+  <!-- Stage 1 -->
+  <rect x="24" y="38" width="262" height="108" rx="3" fill="#FDF5F0" stroke="#8C3B19" stroke-width="1.1"/>
+  <text x="155" y="55" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="7.9" font-weight="600">STAGE 1 · AUDIT (RETAIN VS. MIGRATE)</text>
+  <text x="155" y="72" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.6" font-weight="700">Stay Monolith vs. Migrate?</text>
+  <text x="36" y="90" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="7.3">&#8226; Quantify peak-traffic loss &amp; downtime</text>
+  <text x="36" y="104" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="7.3">&#8226; Audit hardware refresh CAPEX &amp; SPOFs</text>
+  <text x="36" y="118" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="7.3">&#8226; Model BEP before touching tools</text>
+  <text x="155" y="136" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="7.2" font-weight="600">FTA (IEC 61025) + Downtime BIA</text>
+
+  <!-- Stage 2 -->
+  <rect x="314" y="38" width="280" height="108" rx="3" fill="#FFFFFF" stroke="#1B4965" stroke-width="1.2"/>
+  <text x="454" y="55" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.9" font-weight="600">STAGE 2 · REHOST / REPLATFORM</text>
+  <text x="454" y="72" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.6" font-weight="700">GCE-MIG + Managed HA DB</text>
+  <text x="326" y="90" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="7.3">&#8226; Eliminate hardware SPOF (Months 0-6)</text>
+  <text x="326" y="104" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="7.3">&#8226; Minute-level VM scaling + Cloud SQL HA</text>
+  <rect x="324" y="113" width="260" height="25" rx="2" fill="#EAF1F6" stroke="#1B4965" stroke-width="0.9"/>
+  <text x="454" y="129" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.2" font-weight="600">ECONOMIC OFF-RAMP: Stop here if SLA &amp; BEP met</text>
+
+  <!-- Stage 3 -->
+  <rect x="622" y="38" width="274" height="108" rx="3" fill="#F2EFE9" stroke="#245C45" stroke-width="1.2"/>
+  <text x="759" y="55" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.9" font-weight="600">STAGE 3 · REFACTOR / RE-ARCHITECT</text>
+  <text x="759" y="72" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.6" font-weight="700">Multi-AZ GKE-HA</text>
+  <text x="634" y="90" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="7.3">&#8226; Extract ONLY high-value / hot endpoints</text>
+  <text x="634" y="104" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="7.3">&#8226; DevSecOps gates + HPA second-level scale</text>
+  <text x="634" y="118" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="7.3">&#8226; Controlled wave soak &amp; error budgets</text>
+  <text x="759" y="136" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.2" font-weight="600">Months 6-24 · Strictly Economical Scope</text>
+
+  <line x1="286" y1="92" x2="312" y2="92" stroke="#1B4965" stroke-width="1.4" marker-end="url(#ink-arr-0m)"/>
+  <line x1="594" y1="92" x2="620" y2="92" stroke="#1B4965" stroke-width="1.4" marker-end="url(#ink-arr-0m)"/>
+
+  <!-- Bridge Band 1 -> Band 2 (36px generous gap: y=158..194) -->
+  <line x1="454" y1="158" x2="454" y2="192" stroke="#1B4965" stroke-width="1.5" marker-end="url(#ink-arr-0m)"/>
+  <rect x="288" y="165" width="332" height="17" rx="2" fill="#FFFFFF" stroke="#1B4965" stroke-width="0.9"/>
+  <text x="454" y="176.5" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.0" font-weight="600">Once Migrate Approved -&gt; Enforce Closed-Loop Execution Gates</text>
+
+  <!-- BAND 2: CLOSED-LOOP MIGRATION LIFECYCLE (00A: DAY-0 -> SOAK -> DECOMM) -->
+  <rect x="12" y="194" width="896" height="162" rx="4" fill="#EAF1F6" stroke="#1B4965" stroke-width="1.2"/>
+  <text x="24" y="212" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="8.7" font-weight="600">2. CLOSED-LOOP EXECUTION LIFECYCLE &amp; RACI GATES (DAY-0 LANDING ZONE -&gt; 24-72H SOAK -&gt; DECOMM)</text>
+
+  <!-- Phase 1 -->
+  <rect x="24" y="222" width="198" height="122" rx="3" fill="#FFFFFF" stroke="#1B4965" stroke-width="1.1"/>
+  <text x="123" y="239" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.8" font-weight="600">2.1 DAY-0 LANDING ZONE</text>
+  <text x="123" y="255" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.1" font-weight="700">Network &amp; Identity Prep</text>
+  <text x="123" y="272" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">Disjoint RFC 1918 IPAM</text>
+  <text x="123" y="286" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">Split-Horizon DNS + Low TTL</text>
+  <text x="123" y="300" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">VPN / TGW / Private Link</text>
+  <text x="123" y="314" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">IAM Baseline &amp; FinOps Tags</text>
+  <text x="123" y="333" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.1" font-weight="600">A: Infra Lead · Zero Overlap</text>
+
+  <!-- Phase 2 -->
+  <rect x="248" y="222" width="198" height="122" rx="3" fill="#FFFFFF" stroke="#245C45" stroke-width="1.1"/>
+  <text x="347" y="239" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.8" font-weight="600">2.2 PHASED CUTOVER</text>
+  <text x="347" y="255" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.1" font-weight="700">Controlled Transition</text>
+  <text x="347" y="272" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">Parallel / Shadow Validation</text>
+  <text x="347" y="286" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">Security &amp; Schema Go/No-Go</text>
+  <text x="347" y="300" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">Incremental Traffic Shift</text>
+  <text x="347" y="314" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">Warm Legacy Rollback Path</text>
+  <text x="347" y="333" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.1" font-weight="600">A: Sec &amp; Infra · Wave 0-3</text>
+
+  <!-- Phase 3 -->
+  <rect x="472" y="222" width="198" height="122" rx="3" fill="#FDF5F0" stroke="#8C3B19" stroke-width="1.2"/>
+  <text x="571" y="239" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="7.8" font-weight="600">2.3 24-72H SOAK WINDOW</text>
+  <text x="571" y="255" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.1" font-weight="700">Quantitative Verification</text>
+  <text x="571" y="272" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">p95 / p99 Latency Parity</text>
+  <text x="571" y="286" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">5xx Error Rate (&lt; 0.1%)</text>
+  <text x="571" y="300" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">DB Pool Saturation (&lt; 70%)</text>
+  <text x="571" y="314" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">Row-Count / Checksum Parity</text>
+  <text x="571" y="333" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="7.1" font-weight="600">A: Infra Lead · Hard Exit Gate</text>
+
+  <!-- Phase 4 -->
+  <rect x="696" y="222" width="200" height="122" rx="3" fill="#FFFFFF" stroke="#1B4965" stroke-width="1.1"/>
+  <text x="796" y="239" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.8" font-weight="600">2.4 DECOMM &amp; HANDOVER</text>
+  <text x="796" y="255" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.1" font-weight="700">Clean Closure</text>
+  <text x="796" y="272" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">Written Stakeholder Sign-Off</text>
+  <text x="796" y="286" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">Final Archive Snapshot</text>
+  <text x="796" y="300" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">Legacy Host / IP Teardown</text>
+  <text x="796" y="314" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">Runbooks -&gt; Internal Team</text>
+  <text x="796" y="333" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.1" font-weight="600">A: Business · Zero Orphans</text>
+
+  <line x1="222" y1="283" x2="246" y2="283" stroke="#1B4965" stroke-width="1.3" marker-end="url(#ink-arr-0m)"/>
+  <line x1="446" y1="283" x2="470" y2="283" stroke="#1B4965" stroke-width="1.3" marker-end="url(#ink-arr-0m)"/>
+  <line x1="670" y1="283" x2="694" y2="283" stroke="#1B4965" stroke-width="1.3" marker-end="url(#ink-arr-0m)"/>
+
+  <!-- Bridge Band 2 <-> Band 3 (36px generous gap: y=356..392) -->
+  <line x1="347" y1="356" x2="347" y2="390" stroke="#245C45" stroke-width="1.5" marker-end="url(#ink-arr-0mg)"/>
+  <rect x="206" y="363" width="282" height="17" rx="2" fill="#FFFFFF" stroke="#245C45" stroke-width="0.9"/>
+  <text x="347" y="374.5" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.0" font-weight="600">Phased Cutover Executes Endpoint-by-Endpoint</text>
+
+  <line x1="571" y1="392" x2="571" y2="358" stroke="#8C3B19" stroke-width="1.5" stroke-dasharray="3,2" marker-end="url(#ink-arr-0mr)"/>
+  <rect x="498" y="363" width="146" height="17" rx="2" fill="#FFFFFF" stroke="#8C3B19" stroke-width="0.9"/>
+  <text x="571" y="374.5" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="7.0" font-weight="600">Each Wave Passes Soak</text>
+
+  <!-- BAND 3: PROGRESSIVE ENDPOINT CUTOVER (WAVE 0 -> WAVE 3) + DATA BRIDGE -->
+  <rect x="12" y="392" width="896" height="172" rx="4" fill="#F2EFE9" stroke="#245C45" stroke-width="1.2"/>
+  <text x="24" y="410" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="8.7" font-weight="600">3. PROGRESSIVE ENDPOINT CUTOVER: LOW-TRAFFIC FIRST -&gt; SOAK -&gt; WRITE-CRITICAL LAST (IEC 60812 FMEA ORDER)</text>
+
+  <!-- Wave 0 -->
+  <rect x="24" y="420" width="198" height="84" rx="3" fill="#FFFFFF" stroke="#1B4965" stroke-width="1"/>
+  <text x="123" y="436" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.7" font-weight="600">WAVE 0 · PLUMBING</text>
+  <text x="123" y="451" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9" font-weight="700">Zero-State Canary</text>
+  <text x="34" y="466" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">Healthcheck · Static Ref</text>
+  <text x="34" y="479" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">Tests DNS · GW · JWT · FW</text>
+  <text x="123" y="495" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.1" font-weight="600">Rollback: &lt;1m Routing Flip</text>
+
+  <!-- Wave 1 -->
+  <rect x="248" y="420" width="198" height="84" rx="3" fill="#FFFFFF" stroke="#1B4965" stroke-width="1"/>
+  <text x="347" y="436" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.7" font-weight="600">WAVE 1 · LOW-TRAFFIC</text>
+  <text x="347" y="451" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9" font-weight="700">Non-Critical Reads</text>
+  <text x="258" y="466" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">Profile · Catalog · History</text>
+  <text x="258" y="479" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">10%-&gt;50%-&gt;100% + 24h Soak</text>
+  <text x="347" y="495" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.1" font-weight="600">Zero Data Corruption Risk</text>
+
+  <!-- Wave 2 -->
+  <rect x="472" y="420" width="198" height="84" rx="3" fill="#FFFFFF" stroke="#245C45" stroke-width="1.1"/>
+  <text x="571" y="436" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.7" font-weight="600">WAVE 2 · HIGH-TRAFFIC</text>
+  <text x="571" y="451" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9" font-weight="700">Hot Read Endpoints</text>
+  <text x="482" y="466" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">Balance · Search · Tracking</text>
+  <text x="482" y="479" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">Peak HPA + 24-72h Soak</text>
+  <text x="571" y="495" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.1" font-weight="600">Monolith Warm Standby</text>
+
+  <!-- Wave 3 -->
+  <rect x="696" y="420" width="200" height="84" rx="3" fill="#FDF5F0" stroke="#8C3B19" stroke-width="1.2"/>
+  <text x="796" y="436" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="7.7" font-weight="600">WAVE 3 · WRITE-CRITICAL</text>
+  <text x="796" y="451" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9" font-weight="700">Core Money / Ledger</text>
+  <text x="706" y="466" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">Shadow Traffic Diff First</text>
+  <text x="706" y="479" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">Checksum + RACI Sign-Off</text>
+  <text x="796" y="495" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="7.1" font-weight="600">Last After Team Proof</text>
+
+  <line x1="222" y1="462" x2="246" y2="462" stroke="#1B4965" stroke-width="1.3" marker-end="url(#ink-arr-0m)"/>
+  <line x1="446" y1="462" x2="470" y2="462" stroke="#1B4965" stroke-width="1.3" marker-end="url(#ink-arr-0m)"/>
+  <line x1="670" y1="462" x2="694" y2="462" stroke="#1B4965" stroke-width="1.3" marker-end="url(#ink-arr-0m)"/>
+
+  <!-- Split-State Data Bridge Bar -->
+  <rect x="24" y="514" width="872" height="39" rx="3" fill="#FFFFFF" stroke="#1B4965" stroke-width="1"/>
+  <text x="36" y="530" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.7" font-weight="600">SPLIT-STATE DATA BRIDGE (NEVER SPLIT DB &amp; ENDPOINTS SIMULTANEOUSLY):</text>
+  <text x="36" y="545" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="7.3">Wave 0-1: Private Link / PgBouncer to Monolith DB   |   Wave 2: Dedicated Read-Replica / CDC   |   Wave 3: Expand-and-Contract Schema + Checksum Parity</text>
+
+  <!-- BAND 4: LEFT = TCO/BEP + BUBBLE COST | RIGHT = 4 ISO/IEC PILLARS -->
+  <rect x="12" y="578" width="430" height="124" rx="4" fill="#FFFFFF" stroke="#1B4965" stroke-width="1.2"/>
+  <text x="24" y="595" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="8.0" font-weight="600">4A. ILLUSTRATIVE 3-YR CUMULATIVE TCO / REFRESH RAMP &amp; BEP</text>
+
+  <!-- Parallel Bubble Cost shaded zone (M0 - M14) -->
+  <rect x="39.0" y="606.0" width="113.3" height="63.5" fill="#FDF5F0" stroke="none"/>
+  <text x="95.2" y="616.5" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="6.4" font-weight="600">Bubble Cost (M0-M14)</text>
+
+  <!-- Axes -->
+  <line x1="38.0" y1="670.0" x2="332.0" y2="670.0" stroke="#C6C0B4" stroke-width="1"/>
+  <line x1="38.0" y1="606.0" x2="38.0" y2="670.0" stroke="#C6C0B4" stroke-width="1"/>
+
+  <!-- On-Premise -->
+  <polyline points="38.0,670.0 152.3,653.8 201.3,630.3 332.0,607.3" fill="none" stroke="#8C3B19" stroke-width="1.7"/>
+  <text x="199.3" y="627.1" text-anchor="end" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="6.1" font-weight="600">HW Refresh Ramp</text>
+  <text x="337.0" y="609.0" text-anchor="start" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="6.8" font-weight="600">On-Premise</text>
+
+  <!-- Stage 2 Off-Ramp -->
+  <polyline points="38.0,670.0 87.0,656.1 332.0,619.7" fill="none" stroke="#1B4965" stroke-width="1.5" stroke-dasharray="4,2"/>
+  <text x="337.0" y="620.0" text-anchor="start" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="6.8">Stage 2 Off-Ramp</text>
+
+  <!-- Stage 3 Wave GKE + FinOps -->
+  <polyline points="38.0,670.0 87.0,656.1 152.3,640.6 332.0,626.6" fill="none" stroke="#245C45" stroke-width="1.8"/>
+  <text x="337.0" y="631.0" text-anchor="start" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="6.8" font-weight="600">Wave GKE + FinOps</text>
+
+  <!-- BEP 1 & BEP 2 dots -->
+  <line x1="174.7" y1="643.1" x2="174.7" y2="670.0" stroke="#1B4965" stroke-width="0.9" stroke-dasharray="2,2"/>
+  <circle cx="174.7" cy="643.1" r="3.2" fill="#1B4965" stroke="#FFFFFF" stroke-width="0.9"/>
+  <line x1="234.0" y1="634.2" x2="234.0" y2="670.0" stroke="#245C45" stroke-width="0.9" stroke-dasharray="2,2"/>
+  <circle cx="234.0" cy="634.2" r="3.2" fill="#245C45" stroke="#FFFFFF" stroke-width="0.9"/>
+
+  <!-- X-axis milestones -->
+  <text x="38.0" y="682" text-anchor="start" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.4">M0</text>
+  <text x="171.7" y="682" text-anchor="end" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="6.3" font-weight="600">BEP 1 · Stage 2 (~M17)</text>
+  <text x="237.0" y="682" text-anchor="start" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="6.3" font-weight="600">BEP 2 · Stage 3 (~M24)</text>
+  <text x="332.0" y="682" text-anchor="end" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.4">M36</text>
+  <text x="24" y="695" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="5.9">* BEP 2 depends on concurrency &amp; target user population scale; bounded/flat loads stay On-Prem / Stage 2.</text>
+
+  <!-- Bottom Right: 4 Core ISO/IEC Methodological Pillars -->
+  <rect x="460" y="578" width="448" height="124" rx="4" fill="#FAF8F4" stroke="#1B4965" stroke-width="1.2"/>
+  <text x="472" y="596" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="8.3" font-weight="600">4B. METHODOLOGICAL ANCHORS (4 CORE PILLARS + DESIGN REFS)</text>
+
+  <rect x="472" y="606" width="208" height="36" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="0.9"/>
+  <text x="482" y="620" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.5" font-weight="600">ISO 31000 (Risk Mgmt)</text>
+  <text x="482" y="634" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="6.9">RACI Authority · Economic Off-Ramp</text>
+
+  <rect x="688" y="606" width="208" height="36" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="0.9"/>
+  <text x="698" y="620" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.5" font-weight="600">IEC 60812 (FMEA)</text>
+  <text x="698" y="634" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="6.9">Wave 0-&gt;3 Risk-Scored Ordering</text>
+
+  <rect x="472" y="648" width="208" height="36" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="0.9"/>
+  <text x="482" y="662" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="7.5" font-weight="600">IEC 61025 (FTA)</text>
+  <text x="482" y="676" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="6.9">SPOF · Split-State &amp; Rollback Tree</text>
+
+  <rect x="688" y="648" width="208" height="36" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="0.9"/>
+  <text x="698" y="662" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.5" font-weight="600">ISO/IEC 20000-1 (ITSM)</text>
+  <text x="698" y="676" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="6.9">Change · Release · 24-72h Soak Gate</text>
+
+  <text x="472" y="696" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.7">Supporting design refs: FinOps (OPEX/Bubble) · ISO/IEC 25010 (Soak) · ISO 22301 (Downtime BIA)</text>
+</svg>
           </div>
         </figure>
 
@@ -2342,7 +2553,81 @@
             <span>ADVISORY PROPOSAL DELIVERABLES &middot; CLIENT ANONYMIZED &middot; ZERO CLIENT IP</span>
           </div>
           <div class="figure-body">
-            <img class="blueprint-svg" src="./assets/blueprints/fig-1-1-altha-superapp-smart-contract.svg" data-svg-src="./assets/blueprints/fig-1-1-altha-superapp-smart-contract.svg" alt="NDA-Sanitized Advisory Blueprints at PT Altha Dyanusa Consulting: Deliverable A Superapp-to-Microservices decomposition separating Identity and Core Transactional Ledger domains aligned with OJK and Bank Indonesia compliance, and Deliverable B conceptual Smart Contract and permissioned audit ledger verification blueprint" width="920" height="336" loading="lazy">
+            <svg viewBox="0 0 920 336" role="img" aria-label="NDA-Sanitized Advisory Blueprints at PT Altha Dyanusa Consulting: Deliverable A Superapp-to-Microservices decomposition separating Identity and Core Transactional Ledger domains aligned with OJK and Bank Indonesia compliance, and Deliverable B conceptual Smart Contract and permissioned audit ledger verification blueprint">
+  <defs>
+    <marker id="ink-arr-6" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B4965"/>
+    </marker>
+  </defs>
+  <!-- Layer 1: Deliverable A - Superapp-to-Microservices Decomposition (Vendor-Neutral · NDA-Safe) -->
+  <rect x="12" y="12" width="896" height="102" rx="4" fill="#FAF8F4" stroke="#1B4965" stroke-width="1.2"/>
+  <text x="24" y="30" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="9.1" font-weight="600">1. DELIVERABLE A: SUPERAPP-TO-MICROSERVICES DECOMPOSITION (DOMAIN-DRIVEN · NDA-SAFE)</text>
+
+  <rect x="24" y="42" width="174" height="58" rx="3" fill="#EAF1F6" stroke="#1B4965" stroke-width="1.1"/>
+  <text x="111" y="61" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Sans, sans-serif" font-size="9.6" font-weight="600">Frontend &amp; API Gateway</text>
+  <text x="111" y="77" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">JWT Auth · Channel Entry</text>
+  <text x="111" y="90" text-anchor="middle" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="7.3">Decoupled Web / Mobile UI</text>
+
+  <rect x="224" y="42" width="206" height="58" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1"/>
+  <text x="327" y="61" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.6" font-weight="600">Identity &amp; User Domain</text>
+  <text x="327" y="77" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">Account · Profile · Directory</text>
+  <text x="327" y="90" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.4">Isolated Identity DB</text>
+
+  <rect x="456" y="42" width="234" height="58" rx="3" fill="#FFFFFF" stroke="#245C45" stroke-width="1.1"/>
+  <text x="573" y="61" text-anchor="middle" fill="#245C45" font-family="IBM Plex Sans, sans-serif" font-size="9.6" font-weight="600">Core Ledger Microservices</text>
+  <text x="573" y="77" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">Ledger Write · Balance Read</text>
+  <text x="573" y="90" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.4">Tx History · Isolated Ledger DB</text>
+
+  <rect x="716" y="42" width="180" height="58" rx="3" fill="#FFFFFF" stroke="#1B4965" stroke-width="1.1"/>
+  <text x="806" y="61" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Sans, sans-serif" font-size="9.6" font-weight="600">OJK &amp; BI Guardrails</text>
+  <text x="806" y="77" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">Domestic Residency · RBAC</text>
+  <text x="806" y="90" text-anchor="middle" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="7.3">Audit Logging · Fault Isolation</text>
+
+  <line x1="198" y1="71" x2="222" y2="71" stroke="#1B4965" stroke-width="1.2" marker-end="url(#ink-arr-6)"/>
+  <line x1="430" y1="71" x2="454" y2="71" stroke="#1B4965" stroke-width="1.2" marker-end="url(#ink-arr-6)"/>
+  <line x1="690" y1="71" x2="714" y2="71" stroke="#1B4965" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#ink-arr-6)"/>
+
+  <!-- Layer 2: Deliverable B - Smart Contract & Permissioned Audit Blueprint (Advisory Concept Only) -->
+  <rect x="12" y="130" width="896" height="96" rx="4" fill="#F2EFE9" stroke="#245C45" stroke-width="1.2"/>
+  <text x="24" y="148" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="9.1" font-weight="600">2. DELIVERABLE B: SMART CONTRACT &amp; BLOCKCHAIN IMPLEMENTATION BLUEPRINT (CONCEPTUAL ADVISORY ONLY)</text>
+
+  <rect x="24" y="160" width="256" height="54" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1"/>
+  <text x="152" y="179" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.6" font-weight="600">1. Multi-Party Event Intake</text>
+  <text x="152" y="195" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">Verified Claim / Partner Submission</text>
+  <text x="152" y="207" text-anchor="middle" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="7.3">Sanitized Synthetic Workflow</text>
+
+  <rect x="316" y="160" width="276" height="54" rx="3" fill="#FFFFFF" stroke="#245C45" stroke-width="1.2"/>
+  <text x="454" y="179" text-anchor="middle" fill="#245C45" font-family="IBM Plex Sans, sans-serif" font-size="9.6" font-weight="600">2. Smart Contract Policy Gate</text>
+  <text x="454" y="195" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">Deterministic Rule &amp; Fraud Validation</text>
+  <text x="454" y="207" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.3">Automated Settlement Pre-Checks</text>
+
+  <rect x="628" y="160" width="268" height="54" rx="3" fill="#FFFFFF" stroke="#1B4965" stroke-width="1.1"/>
+  <text x="762" y="179" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Sans, sans-serif" font-size="9.6" font-weight="600">3. Permissioned Audit Ledger</text>
+  <text x="762" y="195" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">Immutable Tamper-Evident Trail</text>
+  <text x="762" y="207" text-anchor="middle" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="7.3">PII Off-Chain · Hash Proof On-Chain</text>
+
+  <line x1="280" y1="187" x2="314" y2="187" stroke="#1B4965" stroke-width="1.2" marker-end="url(#ink-arr-6)"/>
+  <line x1="592" y1="187" x2="626" y2="187" stroke="#1B4965" stroke-width="1.2" marker-end="url(#ink-arr-6)"/>
+
+  <!-- Layer 3: Strict NDA, Compliance & Advisory Scope Boundary -->
+  <rect x="12" y="242" width="896" height="82" rx="4" fill="#FDF5F0" stroke="#8C3B19" stroke-width="1.2"/>
+  <text x="24" y="260" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="9.1" font-weight="600">3. STRICT NDA, REGULATORY COMPLIANCE &amp; ADVISORY SCOPE BOUNDARY</text>
+
+  <rect x="24" y="270" width="276" height="42" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1"/>
+  <text x="162" y="287" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.4" font-weight="600">Vendor-Neutral Clean-Room</text>
+  <text x="162" y="302" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.4">Sanitized Domain Pattern · Zero Client IP</text>
+
+  <rect x="322" y="270" width="276" height="42" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1"/>
+  <text x="460" y="287" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.4" font-weight="600">ISO 31000 &amp; Regulatory Fit</text>
+  <text x="460" y="302" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.4">OJK / BI Alignment · Off-Chain PII Safety</text>
+
+  <rect x="620" y="270" width="276" height="42" rx="3" fill="#FFFFFF" stroke="#8C3B19" stroke-width="1.1"/>
+  <text x="758" y="287" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Sans, sans-serif" font-size="9.4" font-weight="600">Advisory Blueprint Only</text>
+  <text x="758" y="302" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.4">Proposal Team Scope · Non-Production</text>
+
+  <line x1="460" y1="114" x2="460" y2="128" stroke="#1B4965" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#ink-arr-6)"/>
+  <line x1="460" y1="226" x2="460" y2="240" stroke="#1B4965" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#ink-arr-6)"/>
+</svg>
           </div>
         </figure>
 
@@ -2423,7 +2708,175 @@
             <span>AS-BUILT PERIMETER + CLEAN-ROOM CORE (ZERO CLIENT IP)</span>
           </div>
           <div class="figure-body">
-            <img class="blueprint-svg" src="./assets/blueprints/fig-2-1-fintech-unified-blueprint.svg" data-svg-src="./assets/blueprints/fig-2-1-fintech-unified-blueprint.svg" alt="Unified NDA-sanitized FinTech architecture combining the delivered Alibaba Cloud Jakarta perimeter (Corporate SSL VPN, Citrix VDI MySQL Workbench to RDS MySQL Enterprise, GitLab Enterprise DevSecOps, Snyk, Harbor, Nexus, Flux CD GitOps, DR readiness, and OpenSearch/ELK, Grafana, Sentry observability) with the clean-room Sovereign Core decoupling model (Strangler Fig monolith decoupling, split Identity and Ledger PostgreSQL 14 databases, keyless OIDC Workload Identity, and 2-cluster Service Mesh failover)" width="920" height="714" loading="lazy">
+            <svg viewBox="0 0 920 714" role="img" aria-label="Unified NDA-sanitized FinTech architecture combining the delivered Alibaba Cloud Jakarta perimeter (Corporate SSL VPN, Citrix VDI MySQL Workbench to RDS MySQL Enterprise, GitLab Enterprise DevSecOps, Snyk, Harbor, Nexus, Flux CD GitOps, DR readiness, and OpenSearch/ELK, Grafana, Sentry observability) with the clean-room Sovereign Core decoupling model (Strangler Fig monolith decoupling, split Identity and Ledger PostgreSQL 14 databases, keyless OIDC Workload Identity, and 2-cluster Service Mesh failover)">
+  <defs>
+    <marker id="ink-arr-1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B4965"/>
+    </marker>
+    <marker id="ink-arr-1g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#245C45"/>
+    </marker>
+    <marker id="ink-arr-1r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8C3B19"/>
+    </marker>
+  </defs>
+
+  <!-- PART I: DELIVERED PRODUCTION PERIMETER [AS-BUILT · NDA-SAFE] -->
+  <rect x="12" y="10" width="896" height="74" rx="4" fill="#EAF1F6" stroke="#1B4965" stroke-width="1.2"/>
+  <text x="24" y="27" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="8.8" font-weight="600">0. [AS-BUILT] ZERO-DIRECT-ACCESS PERIMETER &amp; GATED DB WORKSPACE (NDA-SANITIZED · ZERO INTERNAL URLS)</text>
+
+  <rect x="24" y="36" width="412" height="40" rx="3" fill="#FFFFFF" stroke="#1B4965" stroke-width="1.1"/>
+  <text x="230" y="52" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Sans, sans-serif" font-size="9.8" font-weight="600">Corporate SSL VPN Perimeter</text>
+  <text x="230" y="67" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.8">Encrypted Internal Entry · Endpoints &amp; Ports Omitted</text>
+
+  <rect x="470" y="36" width="426" height="40" rx="3" fill="#FDF5F0" stroke="#8C3B19" stroke-width="1.1"/>
+  <text x="683" y="52" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Sans, sans-serif" font-size="9.6" font-weight="600">Citrix VDI (MySQL Workbench) -&gt; Alibaba Cloud RDS MySQL</text>
+  <text x="683" y="67" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.7">RDS MySQL Enterprise · Zero Direct Workstation-to-RDS Access</text>
+
+  <line x1="436" y1="56" x2="468" y2="56" stroke="#1B4965" stroke-width="1.3" marker-end="url(#ink-arr-1)"/>
+  <line x1="230" y1="84" x2="230" y2="96" stroke="#1B4965" stroke-width="1.3" stroke-dasharray="3,2" marker-end="url(#ink-arr-1)"/>
+
+  <!-- Layer 1: Source, Artifacts & DevSecOps -->
+  <rect x="12" y="98" width="896" height="78" rx="4" fill="#FAF8F4" stroke="#C6C0B4" stroke-width="1.2"/>
+  <text x="24" y="115" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="8.8" font-weight="600">1. [AS-BUILT] SOURCE, ARTIFACTS &amp; DEVSECOPS PIPELINE (GITLAB ENT. + SNYK + HARBOR + NEXUS)</text>
+
+  <rect x="24" y="124" width="258" height="42" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1"/>
+  <text x="153" y="141" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.8" font-weight="600">GitLab Enterprise SCM &amp; MR</text>
+  <text x="153" y="157" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.8">Protected Branches · MR SoD Reviews</text>
+
+  <rect x="312" y="124" width="274" height="42" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1"/>
+  <text x="449" y="141" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.8" font-weight="600">GitLab CI Security Gates + Snyk</text>
+  <text x="449" y="157" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.8">SAST · Staging DAST · Secret Detection</text>
+
+  <rect x="616" y="124" width="280" height="42" rx="3" fill="#FFFFFF" stroke="#1B4965" stroke-width="1.2"/>
+  <text x="756" y="141" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Sans, sans-serif" font-size="9.8" font-weight="600">Harbor Registry &amp; Nexus Repo</text>
+  <text x="756" y="157" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.8">Private Images &amp; Build Artifacts · RBAC</text>
+
+  <line x1="282" y1="145" x2="310" y2="145" stroke="#1B4965" stroke-width="1.3" marker-end="url(#ink-arr-1)"/>
+  <line x1="586" y1="145" x2="614" y2="145" stroke="#1B4965" stroke-width="1.3" marker-end="url(#ink-arr-1)"/>
+
+  <!-- Connectors Band 1 <-> Band 2 -->
+  <line x1="153" y1="198" x2="153" y2="178" stroke="#1B4965" stroke-width="1.4" stroke-dasharray="4,3" marker-end="url(#ink-arr-1)"/>
+  <text x="163" y="191" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.8" font-weight="600">PULL-BASED GITOPS RECONCILIATION (FLUX CD)</text>
+  <line x1="756" y1="176" x2="756" y2="196" stroke="#245C45" stroke-width="1.4" marker-end="url(#ink-arr-1g)"/>
+  <text x="746" y="191" text-anchor="end" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.6" font-weight="600">VERIFIED IMAGES &amp; ARTIFACTS</text>
+
+  <!-- Layer 2: Delivered Alibaba Cloud Runtime -->
+  <rect x="12" y="198" width="896" height="84" rx="4" fill="#F2EFE9" stroke="#245C45" stroke-width="1.2"/>
+  <text x="24" y="215" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="8.8" font-weight="600">2. [AS-BUILT] ALIBABA CLOUD JAKARTA (NKRI) RUNTIME, GITOPS DELIVERY &amp; DR READINESS</text>
+
+  <rect x="24" y="225" width="268" height="46" rx="3" fill="#FFFFFF" stroke="#245C45" stroke-width="1.1"/>
+  <text x="158" y="243" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.8" font-weight="600">Flux CD Pull Controllers</text>
+  <text x="158" y="259" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.8">Declarative Sync from GitLab Ent.</text>
+
+  <rect x="324" y="225" width="268" height="46" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1"/>
+  <text x="458" y="243" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.8" font-weight="600">Stateless Microservices</text>
+  <text x="458" y="259" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.8">Container Hardening · Least-Privilege RBAC</text>
+
+  <rect x="624" y="225" width="272" height="46" rx="3" fill="#FDF5F0" stroke="#8C3B19" stroke-width="1.2"/>
+  <text x="760" y="243" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Sans, sans-serif" font-size="9.8" font-weight="600">FinTech DR Readiness</text>
+  <text x="760" y="259" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.8">Domestic NKRI Continuity Alignment</text>
+
+  <line x1="292" y1="248" x2="322" y2="248" stroke="#1B4965" stroke-width="1.3" marker-end="url(#ink-arr-1)"/>
+  <line x1="592" y1="248" x2="622" y2="248" stroke="#1B4965" stroke-width="1.3" stroke-dasharray="3,2" marker-end="url(#ink-arr-1)"/>
+
+  <!-- STRUCTURAL BRIDGE: AS-BUILT PERIMETER -> CLEAN-ROOM CORE -->
+  <line x1="128" y1="282" x2="128" y2="316" stroke="#8C3B19" stroke-width="1.5" stroke-dasharray="4,2" marker-end="url(#ink-arr-1r)"/>
+  <rect x="36" y="290" width="184" height="17" rx="2" fill="#FFFFFF" stroke="#8C3B19" stroke-width="0.9"/>
+  <text x="128" y="301.5" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="7.1" font-weight="600">HQ Access Boundary (NDA Gap)</text>
+
+  <line x1="458" y1="282" x2="458" y2="316" stroke="#1B4965" stroke-width="1.6" stroke-dasharray="4,2" marker-end="url(#ink-arr-1)"/>
+  <rect x="334" y="290" width="248" height="17" rx="2" fill="#FFFFFF" stroke="#1B4965" stroke-width="0.9"/>
+  <text x="458" y="301.5" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.1" font-weight="600">Pod CIDR Strangler Fig &amp; OIDC Auth [REF]</text>
+
+  <line x1="760" y1="282" x2="760" y2="316" stroke="#245C45" stroke-width="1.6" stroke-dasharray="4,2" marker-end="url(#ink-arr-1g)"/>
+  <rect x="650" y="290" width="220" height="17" rx="2" fill="#FFFFFF" stroke="#245C45" stroke-width="0.9"/>
+  <text x="760" y="301.5" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.1" font-weight="600">Sovereign Multi-Cluster DR [REF]</text>
+
+  <!-- PART II: CLEAN-ROOM SOVEREIGN CORE RECONSTRUCTION [REF] -->
+  <rect x="12" y="318" width="896" height="270" rx="5" fill="#FDF5F0" stroke="#8C3B19" stroke-width="1.4" stroke-dasharray="6,3"/>
+  <text x="24" y="337" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="8.8" font-weight="600">3. [CLEAN-ROOM REF · ZERO CLIENT IP] SOVEREIGN CORE DECOUPLING MODEL (NOT DEPLOYED TO KREDIT PINTAR PROD)</text>
+
+  <!-- Left Context Column: Sovereignty Puzzle -->
+  <rect x="24" y="348" width="214" height="226" rx="4" fill="#FFFFFF" stroke="#8C3B19" stroke-width="1.1"/>
+  <text x="36" y="368" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="8.2" font-weight="600">SOVEREIGNTY PUZZLE</text>
+  <text x="36" y="388" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.6" font-weight="700">Regulated Core Decoupling</text>
+  <text x="36" y="407" fill="#44403C" font-family="IBM Plex Sans, sans-serif" font-size="8.3">Monolithic cores &amp; static keys</text>
+  <text x="36" y="421" fill="#44403C" font-family="IBM Plex Sans, sans-serif" font-size="8.3">create blast-radius risk and</text>
+  <text x="36" y="435" fill="#44403C" font-family="IBM Plex Sans, sans-serif" font-size="8.3">block domestic DR sovereignty.</text>
+
+  <rect x="34" y="449" width="194" height="52" rx="3" fill="#FDF5F0" stroke="#8C3B19" stroke-width="0.9"/>
+  <text x="131" y="466" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="7.6" font-weight="600">REGULATORY TENSION</text>
+  <text x="131" y="481" text-anchor="middle" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="7.2">POJK 10/2022 &amp; POJK 4/2021</text>
+  <text x="131" y="493" text-anchor="middle" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="7.2">require domestic core control.</text>
+
+  <rect x="34" y="511" width="194" height="52" rx="3" fill="#EAF1F6" stroke="#1B4965" stroke-width="0.9"/>
+  <text x="131" y="528" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.6" font-weight="600">CLEAN-ROOM PROOF</text>
+  <text x="131" y="543" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Mono, monospace" font-size="7.2">Unified Bash Ops + Skaffold</text>
+  <text x="131" y="555" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Mono, monospace" font-size="7.2">Validated with zero client IP.</text>
+
+  <line x1="238" y1="461" x2="262" y2="461" stroke="#1B4965" stroke-width="1.5" marker-end="url(#ink-arr-1)"/>
+
+  <!-- Right 2x2 Connected Clean-Room Architecture Grid -->
+  <rect x="264" y="348" width="632" height="226" rx="4" fill="#FAF8F4" stroke="#1B4965" stroke-width="1.2"/>
+
+  <!-- A. Strangler Fig -->
+  <rect x="276" y="360" width="290" height="90" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1"/>
+  <text x="288" y="378" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="8" font-weight="600">A. STRANGLER FIG MONOLITH DECOUPLING</text>
+  <text x="288" y="395" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.2" font-weight="600">Core Monolith -&gt; K8s Microservices</text>
+  <text x="288" y="411" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.4">Legacy VM + Pod CIDR firewall (TCP:8080)</text>
+  <text x="288" y="425" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.4">Decoupled Ledger, Balance &amp; Tx Services</text>
+  <text x="288" y="439" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.3" font-weight="600">Skaffold GitOps · Checkstyle · Unit/E2E</text>
+
+  <!-- B. Split DBs -->
+  <rect x="592" y="360" width="292" height="90" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1"/>
+  <text x="604" y="378" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="8" font-weight="600">B. SPLIT TRANSACTIONAL DATABASES</text>
+  <text x="604" y="395" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.2" font-weight="600">Domain Data Isolation (PostgreSQL 14)</text>
+  <text x="604" y="411" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.4">Identity Domain DB (accounts-db)</text>
+  <text x="604" y="425" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.4">Ledger Domain DB (Double-Entry ledger-db)</text>
+  <text x="604" y="439" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.3" font-weight="600">Transactional Outbox + CDC · Zero Dual-Write</text>
+
+  <!-- C. Keyless Identity -->
+  <rect x="276" y="472" width="290" height="90" rx="3" fill="#FFFFFF" stroke="#245C45" stroke-width="1.1"/>
+  <text x="288" y="490" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="8" font-weight="600">C. KEYLESS WORKLOAD IDENTITY</text>
+  <text x="288" y="507" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.2" font-weight="600">Zero Static DB / Service Keys</text>
+  <text x="288" y="523" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.4">K8s ServiceAccount &lt;-&gt; Cloud IAM OIDC</text>
+  <text x="288" y="537" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.4">Distroless Non-Root · PSA Restricted</text>
+  <text x="288" y="551" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.3" font-weight="600">Portable: ACK RRSA / AWS IRSA / GCP WI</text>
+
+  <!-- D. 2-Cluster Service Mesh -->
+  <rect x="592" y="472" width="292" height="90" rx="3" fill="#FFFFFF" stroke="#1B4965" stroke-width="1.1"/>
+  <text x="604" y="490" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="8" font-weight="600">D. 2-CLUSTER SERVICE MESH FAILOVER</text>
+  <text x="604" y="507" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.2" font-weight="600">Managed Service Mesh + Multi-Cluster Ingress</text>
+  <text x="604" y="523" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.4">Primary &amp; Standby Cluster Mesh Discovery</text>
+  <text x="604" y="537" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.4">Strict mTLS + Cross-Cluster Pod Firewall</text>
+  <text x="604" y="551" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.3" font-weight="600">Active-Active Sovereign DR (NKRI 3-AZ)</text>
+
+  <!-- Internal Connectors inside 2x2 Sovereign Core -->
+  <line x1="566" y1="405" x2="590" y2="405" stroke="#1B4965" stroke-width="1.3" marker-end="url(#ink-arr-1)"/>
+  <line x1="421" y1="472" x2="421" y2="452" stroke="#245C45" stroke-width="1.3" marker-end="url(#ink-arr-1g)"/>
+  <text x="428" y="465" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="6.8" font-weight="600">OIDC Token</text>
+  <line x1="566" y1="517" x2="590" y2="517" stroke="#245C45" stroke-width="1.3" marker-end="url(#ink-arr-1g)"/>
+  <line x1="738" y1="472" x2="738" y2="452" stroke="#1B4965" stroke-width="1.3" stroke-dasharray="3,2" marker-end="url(#ink-arr-1)"/>
+  <text x="745" y="465" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="6.8" font-weight="600">Sync / DR</text>
+
+  <!-- PART III: UNIFIED OBSERVABILITY & OJK/BI GOVERNANCE -->
+  <line x1="235" y1="588" x2="235" y2="610" stroke="#1B4965" stroke-width="1.3" stroke-dasharray="3,2" marker-end="url(#ink-arr-1)"/>
+  <text x="245" y="603" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.2" font-weight="600">LOGS, TRACES &amp; AUDIT EVENTS</text>
+  <line x1="682" y1="588" x2="682" y2="610" stroke="#245C45" stroke-width="1.3" stroke-dasharray="3,2" marker-end="url(#ink-arr-1g)"/>
+  <text x="692" y="603" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.2" font-weight="600">COMPLIANCE &amp; WORM EVIDENCE</text>
+
+  <rect x="12" y="612" width="896" height="90" rx="4" fill="#FAF8F4" stroke="#1B4965" stroke-width="1.2"/>
+  <text x="24" y="630" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="8.8" font-weight="600">4. [AS-BUILT + REF] UNIFIED 3-PILLAR OBSERVABILITY, WORM AUDIT &amp; OJK / BANK INDONESIA GOVERNANCE</text>
+
+  <rect x="24" y="640" width="422" height="50" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1"/>
+  <text x="235" y="658" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.8" font-weight="600">OpenSearch / ELK · Grafana · Sentry</text>
+  <text x="235" y="674" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.6">Delivered Logs, Metrics &amp; Errors · PII Masking &amp; OSS WORM [REF]</text>
+
+  <rect x="468" y="640" width="428" height="50" rx="3" fill="#FFFFFF" stroke="#245C45" stroke-width="1.1"/>
+  <text x="682" y="658" text-anchor="middle" fill="#245C45" font-family="IBM Plex Sans, sans-serif" font-size="9.8" font-weight="600">OJK &amp; Bank Indonesia Compliance Alignment</text>
+  <text x="682" y="674" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.6">POJK 10/POJK.05/2022 · POJK 4/2021 · UU PDP · Domestic NKRI Trail</text>
+</svg>
           </div>
         </figure>
 
@@ -2572,7 +3025,376 @@
             <span>120 JVM MICROSERVICES &middot; ROBOTICS / IoT &middot; HADOOP LAKE</span>
           </div>
           <div class="figure-body">
-            <img class="blueprint-svg" src="./assets/blueprints/fig-3-1-logistics-unified-eks-iot-lake.svg" data-svg-src="./assets/blueprints/fig-3-1-logistics-unified-eks-iot-lake.svg" alt="Single unified express logistics infrastructure diagram showing Azure DevOps CI/CD, Mobile CI/CD, GKE Pre-Prod Validation, and ELK/Prometheus Observability connected directly to one Amazon EKS Production Cluster running ~120 JVM (Java/Kotlin) microservices across all 6 post-checkout and last-mile domains, integrating externally with SATRIA Courier Field App, Hub Robotics and IoT Edge (sorting robots, PLC/WCS, optical and dimension/weight scanners), Amazon S3 Presigned POD Vault, Basemap GIS API, Marketplaces and B2B, Public Tracking, Bank Virtual Account Settlement, and downstream Hadoop Big Data Analytics Lake (HDFS/Spark/Hive)" width="920" height="902" loading="lazy">
+            <svg viewBox="0 0 920 902" role="img" aria-label="Single unified express logistics infrastructure diagram showing Azure DevOps CI/CD, Mobile CI/CD, GKE Pre-Prod Validation, and ELK/Prometheus Observability connected directly to one Amazon EKS Production Cluster running ~120 JVM (Java/Kotlin) microservices across all 6 post-checkout and last-mile domains, integrating externally with SATRIA Courier Field App, Hub Robotics and IoT Edge (sorting robots, PLC/WCS, optical and dimension/weight scanners), Amazon S3 Presigned POD Vault, Basemap GIS API, Marketplaces and B2B, Public Tracking, Bank Virtual Account Settlement, and downstream Hadoop Big Data Analytics Lake (HDFS/Spark/Hive)">
+  <defs>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B4965"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#245C45"/>
+    </marker>
+    <marker id="arr-rust" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8C3B19"/>
+    </marker>
+  </defs>
+
+  <!-- =======================================================
+       BAND 1: DELIVERY, VALIDATION & OBSERVABILITY (AS-BUILT)
+       ======================================================= -->
+  <!-- 5. Mobile CI/CD -->
+  <rect x="12" y="8" width="154" height="154" rx="4" fill="#FAF8F4" stroke="#245C45" stroke-width="1.2"/>
+  <text x="89" y="25" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="8.3" font-weight="600">5. MOBILE CI/CD</text>
+  <rect x="21" y="34" width="136" height="118" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1"/>
+  <text x="89" y="55" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.4" font-weight="600">App Center /</text>
+  <text x="89" y="68" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.4" font-weight="600">Azure Pipelines</text>
+  <text x="89" y="88" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.3">Android (.apk/.aab)</text>
+  <text x="89" y="102" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.3">iOS (.ipa) Signing</text>
+  <text x="89" y="122" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.3" font-weight="600">Staged Courier</text>
+  <text x="89" y="134" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.3" font-weight="600">App Rollouts</text>
+
+  <!-- 1. Azure DevOps CI/CD -->
+  <rect x="198" y="8" width="294" height="154" rx="4" fill="#FAF8F4" stroke="#1B4965" stroke-width="1.2"/>
+  <text x="208" y="25" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="8.3" font-weight="600">1. CENTRAL CI/CD &amp; SECURITY (AZURE DEVOPS)</text>
+
+  <rect x="208" y="34" width="133" height="35" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1"/>
+  <text x="274" y="49" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.1" font-weight="600">Azure Repos/Pipe</text>
+  <text x="274" y="62" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">120 JVM Repos</text>
+
+  <rect x="349" y="34" width="133" height="35" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1"/>
+  <text x="415" y="49" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.1" font-weight="600">Nexus &amp; Registry</text>
+  <text x="415" y="62" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">Build-Once Images</text>
+
+  <rect x="208" y="76" width="133" height="35" rx="3" fill="#FFFFFF" stroke="#245C45" stroke-width="1.1"/>
+  <text x="274" y="91" text-anchor="middle" fill="#245C45" font-family="IBM Plex Sans, sans-serif" font-size="9.1" font-weight="600">SonarQube (SAST)</text>
+  <text x="274" y="104" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">Static Quality Gate</text>
+
+  <rect x="349" y="76" width="133" height="35" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1"/>
+  <text x="415" y="91" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.1" font-weight="600">Rancher Control</text>
+  <text x="415" y="104" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">Multi-Cluster Ops</text>
+
+  <rect x="208" y="118" width="274" height="34" rx="3" fill="#F2EFE9" stroke="#C6C0B4" stroke-width="1"/>
+  <text x="345" y="133" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="8.9" font-weight="600">Standardized ConfigMaps, Secrets &amp; Approvals</text>
+  <text x="345" y="146" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.1">Zero-Drift Promotion: Dev -&gt; GKE -&gt; EKS</text>
+
+  <!-- 2. Pre-Prod Validation (GKE) -->
+  <rect x="524" y="8" width="174" height="154" rx="4" fill="#F2EFE9" stroke="#245C45" stroke-width="1.2"/>
+  <text x="611" y="25" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="8.3" font-weight="600">2. PRE-PROD (GKE)</text>
+
+  <rect x="534" y="34" width="154" height="52" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1"/>
+  <text x="611" y="52" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.4" font-weight="600">GKE Staging Cluster</text>
+  <text x="611" y="66" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.2">120 JVM Services</text>
+  <text x="611" y="78" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.2">122 API Endpoints</text>
+
+  <rect x="534" y="94" width="154" height="58" rx="3" fill="#FFFFFF" stroke="#245C45" stroke-width="1.2"/>
+  <text x="611" y="112" text-anchor="middle" fill="#245C45" font-family="IBM Plex Sans, sans-serif" font-size="9.4" font-weight="600">OWASP ZAP (DAST)</text>
+  <text x="611" y="126" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.2">Runtime Security Scan</text>
+  <text x="611" y="142" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.4" font-weight="600">-60% Critical CVEs</text>
+
+  <!-- 4. Observability & On-Call -->
+  <rect x="730" y="8" width="178" height="154" rx="4" fill="#FAF8F4" stroke="#8C3B19" stroke-width="1.2"/>
+  <text x="819" y="25" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="8.3" font-weight="600">4. OBSERVABILITY</text>
+
+  <rect x="740" y="34" width="158" height="52" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1"/>
+  <text x="819" y="52" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.3" font-weight="600">ELK + Prom / Grafana</text>
+  <text x="819" y="66" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.2">AWB Trace &amp; JVM Heap</text>
+  <text x="819" y="78" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.2">Logs &amp; Cluster Metrics</text>
+
+  <rect x="740" y="94" width="158" height="58" rx="3" fill="#FFFFFF" stroke="#245C45" stroke-width="1.1"/>
+  <text x="819" y="112" text-anchor="middle" fill="#245C45" font-family="IBM Plex Sans, sans-serif" font-size="9.3" font-weight="600">SLO Burn Alerting</text>
+  <text x="819" y="126" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.2">Pushover (Fast-Burn)</text>
+  <text x="819" y="140" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.2">MS Teams · Slack</text>
+
+  <!-- Band 1 Horizontal Arrows -->
+  <line x1="198" y1="85" x2="168" y2="85" stroke="#245C45" stroke-width="1.8" marker-end="url(#arr-green)"/>
+  <text x="183" y="78" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="6.8" font-weight="600">Mob</text>
+
+  <line x1="492" y1="85" x2="522" y2="85" stroke="#1B4965" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+  <text x="507" y="78" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="6.8" font-weight="600">Build</text>
+
+  <line x1="698" y1="62" x2="728" y2="62" stroke="#1B4965" stroke-width="1.5" stroke-dasharray="4,2" marker-end="url(#arr-blue)"/>
+  <text x="713" y="55" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.7">Logs</text>
+
+  <!-- =======================================================
+       BAND 2: EXTERNAL CLIENTS, ROBOTICS/IoT EDGE & EKS HIGHWAYS
+       ======================================================= -->
+  <!-- Direct Vertical Arrow: 5. Mobile CI/CD -> SATRIA Courier App -->
+  <line x1="92" y1="162" x2="92" y2="202" stroke="#245C45" stroke-width="2" marker-end="url(#arr-green)"/>
+  <rect x="40" y="173" width="104" height="16" rx="2" fill="#FFFFFF" stroke="#245C45" stroke-width="0.9"/>
+  <text x="92" y="184" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="6.9" font-weight="600">Signed APK/IPA</text>
+
+  <!-- SATRIA Courier Field App (Outside EKS, x=26..158) -->
+  <rect x="26" y="204" width="132" height="90" rx="4" fill="#F2EFE9" stroke="#245C45" stroke-width="1.3"/>
+  <text x="92" y="220" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.5" font-weight="600">SATRIA FIELD APP</text>
+  <text x="92" y="236" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9" font-weight="700">20,000+ Couriers</text>
+  <text x="92" y="252" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Offline SQLite Outbox</text>
+  <text x="92" y="266" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Full Jitter Sync Retry</text>
+  <text x="92" y="282" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="6.9" font-weight="600">WebP ~150KB + GPS</text>
+
+  <!-- Edge CDN / WAF (Fronting EKS Ingress, x=190..332) -->
+  <rect x="190" y="204" width="142" height="90" rx="4" fill="#EAF1F6" stroke="#1B4965" stroke-width="1.3"/>
+  <text x="261" y="220" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.6" font-weight="600">EDGE CDN / WAF</text>
+  <text x="261" y="236" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9" font-weight="700">IIX &amp; OpenIXP Edge</text>
+  <text x="261" y="252" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Rate Limit · Bot WAF</text>
+  <text x="261" y="266" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">TLS Termination</text>
+  <text x="261" y="282" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="6.9" font-weight="600">Tracking Micro-Cache</text>
+
+  <!-- Marketplace & B2B Handoff (Outside EKS, x=364..496) -->
+  <rect x="364" y="204" width="132" height="90" rx="4" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1.2"/>
+  <text x="430" y="220" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.3" font-weight="600">POST-CHECKOUT</text>
+  <text x="430" y="236" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9" font-weight="700">Marketplaces &amp; B2B</text>
+  <text x="430" y="252" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Shopee · Tokopedia</text>
+  <text x="430" y="266" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Paid / COD Confirmed</text>
+  <text x="430" y="282" text-anchor="middle" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="6.8" font-weight="600">Idempotency-Key</text>
+
+  <!-- Horizontal Ingress Arrows into Edge CDN / WAF -->
+  <line x1="158" y1="249" x2="188" y2="249" stroke="#245C45" stroke-width="1.8" marker-end="url(#arr-green)"/>
+  <text x="173" y="242" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="6.7" font-weight="600">Sync</text>
+
+  <line x1="364" y1="249" x2="334" y2="249" stroke="#1B4965" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+  <text x="349" y="242" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="6.7" font-weight="600">HTTPS</text>
+
+  <!-- Direct Platform Highway 1: GKE Pre-Prod -> Amazon EKS Cluster Top Wall (x=557, 100% CLEAR) -->
+  <line x1="557" y1="162" x2="557" y2="326" stroke="#1B4965" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+  <rect x="504" y="234" width="106" height="28" rx="3" fill="#EAF1F6" stroke="#1B4965" stroke-width="1.1"/>
+  <text x="557" y="246" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="6.9" font-weight="600">PROMOTE JVM</text>
+  <text x="557" y="257" text-anchor="middle" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="6.6">Rancher Verified</text>
+
+  <!-- HUB ROBOTICS & IoT EDGE (Physical Hub Floor outside EKS, x=618..768) -->
+  <rect x="618" y="204" width="150" height="90" rx="4" fill="#F2EFE9" stroke="#245C45" stroke-width="1.3"/>
+  <text x="693" y="220" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.5" font-weight="600">HUB ROBOTICS &amp; IoT</text>
+  <text x="693" y="236" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9" font-weight="700">Automated Hub Floor</text>
+  <text x="693" y="252" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Sorting Robots &amp; WCS/PLC</text>
+  <text x="693" y="266" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Optical, Weight &amp; Dim IoT</text>
+  <text x="693" y="282" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="6.8" font-weight="600">Scan In · Chute Route Out</text>
+
+  <!-- Direct Platform Highway 2: Amazon EKS Cluster Top Wall -> Observability (x=844, 100% CLEAR, UP) -->
+  <line x1="844" y1="328" x2="844" y2="164" stroke="#8C3B19" stroke-width="2.2" stroke-dasharray="5,3" marker-end="url(#arr-rust)"/>
+  <rect x="780" y="234" width="128" height="28" rx="3" fill="#FDF5F0" stroke="#8C3B19" stroke-width="1.1"/>
+  <text x="844" y="246" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="6.9" font-weight="600">PROD TELEMETRY</text>
+  <text x="844" y="257" text-anchor="middle" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="6.6">AWB, JVM &amp; IoT Logs</text>
+
+  <!-- =======================================================
+       LEFT EXTERNAL STORAGE & GIS COLUMN (OUTSIDE EKS)
+       ======================================================= -->
+  <!-- Direct Media Bypass: SATRIA Field App -> Amazon S3 POD (100% OUTSIDE EKS!) -->
+  <line x1="92" y1="294" x2="92" y2="346" stroke="#245C45" stroke-width="2" marker-end="url(#arr-green)"/>
+  <rect x="26" y="309" width="132" height="24" rx="2" fill="#FFFFFF" stroke="#245C45" stroke-width="0.9"/>
+  <text x="92" y="319.5" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="6.7" font-weight="600">Direct Presigned PUT</text>
+  <text x="92" y="329.5" text-anchor="middle" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="6.4">(100% Bypasses EKS Pods)</text>
+
+  <!-- Amazon S3 POD Box -->
+  <rect x="26" y="348" width="132" height="82" rx="4" fill="#FFFFFF" stroke="#245C45" stroke-width="1.2"/>
+  <text x="92" y="365" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.6" font-weight="600">AMAZON S3 POD</text>
+  <text x="92" y="381" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="8.9" font-weight="600">e-POD Photo Vault</text>
+  <text x="92" y="397" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">30d Standard Tier</text>
+  <text x="92" y="411" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Hourly TAR -&gt; Glacier</text>
+  <text x="92" y="424" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="6.8" font-weight="600">Zero EKS Media Proxy</text>
+
+  <!-- Far-left Courier Nav Channel (x=14): SATRIA Field App <-> Basemap / GIS API -->
+  <path d="M 26 266 L 14 266 L 14 516 L 24 516" fill="none" stroke="#1B4965" stroke-width="1.5" stroke-dasharray="3,2" marker-end="url(#arr-blue)" marker-start="url(#arr-blue)"/>
+  <text x="10" y="395" transform="rotate(-90 10 395)" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="6.7" font-weight="600">Courier Nav</text>
+
+  <!-- Basemap / GIS API Box (External Commodity Provider) -->
+  <rect x="26" y="468" width="132" height="96" rx="4" fill="#FFFFFF" stroke="#1B4965" stroke-width="1.2"/>
+  <text x="92" y="485" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.6" font-weight="600">BASEMAP / GIS API</text>
+  <text x="92" y="501" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="8.9" font-weight="600">3rd-Party Map Layer</text>
+  <text x="92" y="517" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Google / HERE / OSM</text>
+  <text x="92" y="531" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Geocode &amp; Navigation</text>
+  <text x="92" y="549" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="6.7" font-weight="600">Not Marketplace-Bound</text>
+
+  <!-- Compact Flow Legend Box (Bottom-Left) -->
+  <rect x="26" y="608" width="132" height="176" rx="4" fill="#FAF8F4" stroke="#C6C0B4" stroke-width="1.1"/>
+  <text x="35" y="625" fill="#1C1B19" font-family="IBM Plex Mono, monospace" font-size="7.4" font-weight="600">INTEGRATION KEY</text>
+  <line x1="35" y1="642" x2="57" y2="642" stroke="#1B4965" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <text x="63" y="645" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="6.6">Sync API / CI</text>
+  <line x1="35" y1="664" x2="57" y2="664" stroke="#245C45" stroke-width="2" marker-end="url(#arr-green)"/>
+  <text x="63" y="667" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="6.6">Async / IoT / S3</text>
+  <line x1="35" y1="686" x2="57" y2="686" stroke="#1B4965" stroke-width="1.6" stroke-dasharray="3,2" marker-end="url(#arr-blue)"/>
+  <text x="63" y="689" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="6.6">GIS / Stage Log</text>
+  <line x1="35" y1="708" x2="57" y2="708" stroke="#8C3B19" stroke-width="1.8" stroke-dasharray="4,2" marker-end="url(#arr-rust)"/>
+  <text x="63" y="711" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="6.6">Prod Telemetry</text>
+  <line x1="35" y1="730" x2="57" y2="730" stroke="#8C3B19" stroke-width="2" marker-end="url(#arr-rust)"/>
+  <text x="63" y="733" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="6.6">COD Settlement</text>
+  <rect x="35" y="746" width="114" height="28" rx="2" fill="#FDF5F0" stroke="#8C3B19" stroke-width="1"/>
+  <text x="92" y="758" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="6.5" font-weight="600">ONE UNIFIED EKS</text>
+  <text x="92" y="769" text-anchor="middle" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="6.3">JVM · IoT · Lake</text>
+
+  <!-- =======================================================
+       UNIFIED PRODUCTION INFRASTRUCTURE ENCLOSURE:
+       3. AMAZON EKS PRODUCTION CLUSTER (x=188..908, y=328..784)
+       ======================================================= -->
+  <rect x="188" y="328" width="720" height="456" rx="5" fill="#FDF5F0" stroke="#8C3B19" stroke-width="1.8"/>
+
+  <!-- Cluster Header Strip positioned cleanly between left ingress (x=261) and right IoT ingress (x=693) -->
+  <rect x="318" y="334" width="308" height="28" rx="3" fill="#FAF8F4" stroke="#8C3B19" stroke-width="1"/>
+  <text x="472" y="346" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="7.2" font-weight="600">3. AMAZON EKS PROD [~120 JVM SVCS · HPA · &lt;1s]</text>
+  <text x="472" y="357" text-anchor="middle" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="6.5">Java/Kotlin MaxRAMPercentage · CFS &lt;10% · 6 Domains [REF]</text>
+
+  <!-- Inbound Arrow 1: Edge CDN / WAF -> API Gateway INSIDE EKS (x=261, centered pill!) -->
+  <line x1="261" y1="294" x2="261" y2="368" stroke="#1B4965" stroke-width="2.2" marker-end="url(#arr-blue)"/>
+  <rect x="212" y="339" width="98" height="16" rx="2" fill="#FFFFFF" stroke="#1B4965" stroke-width="0.9"/>
+  <text x="261" y="350" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="6.6" font-weight="600">HTTPS Ingress</text>
+
+  <!-- Inbound/Outbound Bidirectional Arrow 2: Hub Robotics & IoT <-> API Gateway / IoT Bridge INSIDE EKS (x=693, centered pill!) -->
+  <line x1="693" y1="296" x2="693" y2="368" stroke="#245C45" stroke-width="2.2" marker-end="url(#arr-green)" marker-start="url(#arr-green)"/>
+  <rect x="636" y="339" width="114" height="16" rx="2" fill="#FFFFFF" stroke="#245C45" stroke-width="0.9"/>
+  <text x="693" y="350" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="6.6" font-weight="600">Private VPN / MQTT</text>
+
+  <!-- API Gateway & IoT Edge Ingress Bar Inside EKS -->
+  <rect x="200" y="370" width="696" height="34" rx="3" fill="#FFFFFF" stroke="#245C45" stroke-width="1.3"/>
+  <text x="548" y="385" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="8.1" font-weight="600">API GATEWAY, ALB INGRESS &amp; IoT/WCS BRIDGE (122+ ENDPOINTS · POD READINESS GATES)</text>
+  <text x="548" y="398" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7">OpenAPI · OAuth2/HMAC · Hub Robot/Scanner MQTT-to-HTTP Bridge · W3C traceparent &amp; logistics.awb</text>
+
+  <!-- Sync Fan-Out Trunk from API Gateway -> D2, D1, D3, D4 -->
+  <line x1="548" y1="404" x2="548" y2="424" stroke="#1B4965" stroke-width="1.8"/>
+  <line x1="280" y1="424" x2="814" y2="424" stroke="#1B4965" stroke-width="1.8"/>
+  <line x1="280" y1="424" x2="280" y2="444" stroke="#1B4965" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+  <line x1="462" y1="424" x2="462" y2="444" stroke="#1B4965" stroke-width="1.8" marker-end="url(#arr-blue)"/>
+  <line x1="637" y1="424" x2="637" y2="444" stroke="#245C45" stroke-width="1.8" marker-end="url(#arr-green)"/>
+  <line x1="814" y1="424" x2="814" y2="444" stroke="#245C45" stroke-width="1.8" marker-end="url(#arr-green)"/>
+
+  <rect x="232" y="415" width="96" height="15" rx="2" fill="#FFFFFF" stroke="#1B4965" stroke-width="0.8"/>
+  <text x="280" y="425.5" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="6.7" font-weight="600">POST /rates</text>
+  <rect x="414" y="415" width="96" height="15" rx="2" fill="#FFFFFF" stroke="#1B4965" stroke-width="0.8"/>
+  <text x="462" y="425.5" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="6.7" font-weight="600">POST /order</text>
+  <rect x="583" y="415" width="108" height="15" rx="2" fill="#FFFFFF" stroke="#245C45" stroke-width="0.8"/>
+  <text x="637" y="425.5" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="6.7" font-weight="600">Robot/IoT Scans</text>
+  <rect x="758" y="415" width="112" height="15" rx="2" fill="#FFFFFF" stroke="#245C45" stroke-width="0.8"/>
+  <text x="814" y="425.5" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="6.7" font-weight="600">Courier Sync/URL</text>
+
+  <!-- Horizontal GIS Geocode Integration: Basemap API <-> D2 Carrier GIS -->
+  <line x1="158" y1="516" x2="198" y2="516" stroke="#1B4965" stroke-width="1.6" stroke-dasharray="3,2" marker-end="url(#arr-blue)" marker-start="url(#arr-blue)"/>
+  <text x="178" y="509" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="6.3" font-weight="600">Geo</text>
+
+  <!-- TIER 1 INSIDE EKS: 4 SYNCHRONOUS JVM MICROSERVICE DOMAINS (y=446..566) -->
+  <!-- D2: Tariff, SLA & Carrier GIS -->
+  <rect x="200" y="446" width="160" height="120" rx="4" fill="#FFFFFF" stroke="#1B4965" stroke-width="1.2"/>
+  <text x="208" y="462" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.5" font-weight="600">D2. TARIFF &amp; GIS</text>
+  <text x="208" y="478" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="8.8" font-weight="700">Carrier GIS Routing</text>
+  <text x="208" y="495" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">7,285 Subdistricts</text>
+  <text x="208" y="508" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">L1 Pod + L2 Redis</text>
+  <text x="208" y="521" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Own Hub Polygons</text>
+  <text x="208" y="534" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Chute Route Rules</text>
+  <text x="208" y="555" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="6.9" font-weight="600">98%+ Hit · &lt;100ms</text>
+
+  <!-- Sync Polygon Lookup Arrow D2 <-> D1 -->
+  <line x1="362" y1="506" x2="380" y2="506" stroke="#1B4965" stroke-width="1.5" stroke-dasharray="3,2" marker-end="url(#arr-blue)" marker-start="url(#arr-blue)"/>
+  <text x="371" y="499" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="6.2" font-weight="600">GIS</text>
+
+  <!-- D1: Order Ingestion & AWB -->
+  <rect x="382" y="446" width="160" height="120" rx="4" fill="#FFFFFF" stroke="#1B4965" stroke-width="1.2"/>
+  <text x="390" y="462" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.5" font-weight="600">D1. ORDER &amp; AWB</text>
+  <text x="390" y="478" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="8.8" font-weight="700">Idempotent Booking</text>
+  <text x="390" y="495" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">2-Layer Idempotency</text>
+  <text x="390" y="508" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Redis + DB UNIQUE</text>
+  <text x="390" y="521" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Snowflake / UUIDv7</text>
+  <text x="390" y="534" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Transactional Outbox</text>
+  <text x="390" y="555" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="6.9" font-weight="600">0 Dup AWB · &lt;300ms</text>
+
+  <!-- D3: Hub Sort, Robotics IoT & Monotonic State -->
+  <rect x="556" y="446" width="162" height="120" rx="4" fill="#FFFFFF" stroke="#245C45" stroke-width="1.2"/>
+  <text x="564" y="462" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.5" font-weight="600">D3. HUB, IoT &amp; STATE</text>
+  <text x="564" y="478" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="8.8" font-weight="700">Robot &amp; Manual Sort</text>
+  <text x="564" y="495" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">WCS/PLC IoT Telemetry</text>
+  <text x="564" y="508" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Immutable Event Log</text>
+  <text x="564" y="521" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">CQRS Projection</text>
+  <text x="564" y="534" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Locks POD_DELIVERED</text>
+  <text x="564" y="555" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="6.9" font-weight="600">No State Regression</text>
+
+  <!-- D4: Last-Mile Courier Sync API -->
+  <rect x="732" y="446" width="164" height="120" rx="4" fill="#FFFFFF" stroke="#245C45" stroke-width="1.2"/>
+  <text x="740" y="462" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.5" font-weight="600">D4. COURIER SYNC</text>
+  <text x="740" y="478" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="8.8" font-weight="700">Last-Mile &amp; e-POD</text>
+  <text x="740" y="495" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Receives Field Scans</text>
+  <text x="740" y="508" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Issues S3 Presigned</text>
+  <text x="740" y="521" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Verifies GPS Stamp</text>
+  <text x="740" y="534" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Enriches Carrier GIS</text>
+  <text x="740" y="555" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="6.9" font-weight="600">0% Media on EKS</text>
+
+  <!-- TIER 2 INSIDE EKS: CENTRAL ASYNC EVENT BUS (y=602..636) -->
+  <rect x="200" y="602" width="696" height="34" rx="4" fill="#EAF1F6" stroke="#245C45" stroke-width="1.5"/>
+  <text x="548" y="617" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="8.1" font-weight="600">CENTRAL ASYNC EVENT BUS (KAFKA / SQS · PARTITION KEY: waybill_no)</text>
+  <text x="548" y="630" text-anchor="middle" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="7">Decouples JVM Booking, Robot/IoT &amp; Courier Sync from Webhooks, COD Ledger &amp; Hadoop Lake Sink</text>
+
+  <!-- Connectors: Tier 1 <-> Event Bus -->
+  <line x1="280" y1="566" x2="280" y2="600" stroke="#1B4965" stroke-width="1.6" stroke-dasharray="3,2" marker-end="url(#arr-blue)"/>
+  <text x="287" y="587" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="6.8" font-weight="600">Route Tag</text>
+
+  <line x1="462" y1="566" x2="462" y2="600" stroke="#245C45" stroke-width="1.9" marker-end="url(#arr-green)"/>
+  <text x="469" y="587" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="6.8" font-weight="600">AWB Created</text>
+
+  <line x1="637" y1="566" x2="637" y2="600" stroke="#245C45" stroke-width="1.9" marker-end="url(#arr-green)" marker-start="url(#arr-green)"/>
+  <text x="644" y="587" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="6.8" font-weight="600">Sort &amp; IoT</text>
+
+  <line x1="814" y1="566" x2="814" y2="600" stroke="#245C45" stroke-width="1.9" marker-end="url(#arr-green)"/>
+  <text x="821" y="587" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="6.8" font-weight="600">POD &amp; COD</text>
+
+  <!-- Connectors: Event Bus -> Tier 3 (D5 & D6) + Dedicated Right Rail to Hadoop Lake -->
+  <line x1="356" y1="636" x2="356" y2="666" stroke="#1B4965" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <rect x="304" y="643" width="104" height="15" rx="2" fill="#FFFFFF" stroke="#1B4965" stroke-width="0.8"/>
+  <text x="356" y="653.5" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="6.8" font-weight="600">Status Fan-Out</text>
+
+  <line x1="686" y1="636" x2="686" y2="666" stroke="#8C3B19" stroke-width="2" marker-end="url(#arr-rust)"/>
+  <rect x="626" y="643" width="120" height="15" rx="2" fill="#FFFFFF" stroke="#8C3B19" stroke-width="0.8"/>
+  <text x="686" y="653.5" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="6.8" font-weight="600">POD_COD_COLLECTED</text>
+
+  <!-- Dedicated Right-Side Lake Sink Rail (x=888): Event Bus -> Hadoop Big Data Lake (ZERO box crossing!) -->
+  <path d="M 888 636 L 888 804 L 820 804 L 820 828" fill="none" stroke="#245C45" stroke-width="2" marker-end="url(#arr-green)"/>
+  <rect x="748" y="796" width="144" height="16" rx="2" fill="#FFFFFF" stroke="#245C45" stroke-width="0.9"/>
+  <text x="820" y="807" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="6.8" font-weight="600">Kafka / CDC Lake Sink</text>
+
+  <!-- TIER 3 INSIDE EKS: ASYNC WORKERS & FINANCIAL CORE (y=668..772, right margin x=870..896 clear for Lake Sink!) -->
+  <rect x="200" y="668" width="312" height="104" rx="4" fill="#FFFFFF" stroke="#1B4965" stroke-width="1.2"/>
+  <text x="210" y="685" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.8" font-weight="600">D5. WEBHOOKS &amp; PUBLIC TRACKING</text>
+  <text x="210" y="702" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9" font-weight="700">Per-Tenant Breakers &amp; UU PDP Masking</text>
+  <text x="210" y="719" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7">Isolated Partner Queues · HMAC · DLQ</text>
+  <text x="210" y="734" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7">Public Masked DTO vs. B2B BOLA Check</text>
+  <text x="210" y="756" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.1" font-weight="600">Webhook p95 &lt; 5s · CDN Hit &lt; 30 ms</text>
+
+  <rect x="524" y="668" width="344" height="104" rx="4" fill="#FFFFFF" stroke="#8C3B19" stroke-width="1.2"/>
+  <text x="536" y="685" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="7.8" font-weight="600">D6. COD ACCOUNTING &amp; SETTLEMENT LEDGER</text>
+  <text x="536" y="702" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9" font-weight="700">Immutable Double-Entry ACID Ledger (PG/Aurora)</text>
+  <text x="536" y="719" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7">Append-Only Postings (No UPDATE / DELETE)</text>
+  <text x="536" y="734" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7">3-Balance Model + Automated Daily Bank VA Recon</text>
+  <text x="536" y="756" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="7.1" font-weight="600">Zero-Sum Invariant · 10-Yr Audit (UU 8/1997)</text>
+
+  <!-- =======================================================
+       BAND 4: EXTERNAL OUTBOUND TARGETS & HADOOP DATA LAKE
+       ======================================================= -->
+  <!-- Outbound Arrows Exiting EKS Bottom Border Cleanly -->
+  <line x1="275" y1="772" x2="275" y2="828" stroke="#1B4965" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <rect x="227" y="796" width="96" height="16" rx="2" fill="#FFFFFF" stroke="#1B4965" stroke-width="0.9"/>
+  <text x="275" y="807" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="6.8" font-weight="600">HMAC Push</text>
+
+  <line x1="437" y1="772" x2="437" y2="828" stroke="#1B4965" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <rect x="385" y="796" width="104" height="16" rx="2" fill="#FFFFFF" stroke="#1B4965" stroke-width="0.9"/>
+  <text x="437" y="807" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="6.8" font-weight="600">Masked CDN</text>
+
+  <line x1="622" y1="772" x2="622" y2="828" stroke="#8C3B19" stroke-width="2" marker-end="url(#arr-rust)"/>
+  <rect x="556" y="796" width="132" height="16" rx="2" fill="#FFFFFF" stroke="#8C3B19" stroke-width="0.9"/>
+  <text x="622" y="807" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="6.8" font-weight="600">Daily VA Recon</text>
+
+  <!-- External Target Boxes (4 cleanly aligned columns) -->
+  <rect x="200" y="830" width="150" height="60" rx="4" fill="#FFFFFF" stroke="#1B4965" stroke-width="1.2"/>
+  <text x="275" y="850" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Sans, sans-serif" font-size="9.1" font-weight="700">Marketplace APIs</text>
+  <text x="275" y="865" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Webhook Callbacks</text>
+  <text x="275" y="878" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">+ Pull Fallback</text>
+
+  <rect x="362" y="830" width="150" height="60" rx="4" fill="#FFFFFF" stroke="#1B4965" stroke-width="1.2"/>
+  <text x="437" y="850" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Sans, sans-serif" font-size="9.1" font-weight="700">Public Tracking</text>
+  <text x="437" y="865" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Buyers &amp; Merchants</text>
+  <text x="437" y="878" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">UU PDP Masked</text>
+
+  <rect x="524" y="830" width="196" height="60" rx="4" fill="#FDF5F0" stroke="#8C3B19" stroke-width="1.2"/>
+  <text x="622" y="850" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Sans, sans-serif" font-size="9.1" font-weight="700">Bank VA &amp; Settlement</text>
+  <text x="622" y="865" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Merchant COD Payout</text>
+  <text x="622" y="878" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.9">Zero-Sum Cash Audit</text>
+
+  <rect x="732" y="830" width="176" height="60" rx="4" fill="#F2EFE9" stroke="#245C45" stroke-width="1.3"/>
+  <text x="820" y="848" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.3" font-weight="600">HADOOP BIG DATA LAKE</text>
+  <text x="820" y="863" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="8.8" font-weight="700">HDFS · Spark · Hive</text>
+  <text x="820" y="878" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="6.8">SLA, Robot &amp; GIS Batch BI</text>
+</svg>
           </div>
         </figure>
 
@@ -2729,7 +3551,188 @@
             <span>AS-BUILT ERP &amp; PG HA + CLEAN-ROOM DBAAS V3 (ZERO CLIENT IP)</span>
           </div>
           <div class="figure-body">
-            <img class="blueprint-svg" src="./assets/blueprints/fig-4-1-erp-dbaas-unified-blueprint.svg" data-svg-src="./assets/blueprints/fig-4-1-erp-dbaas-unified-blueprint.svg" alt="Unified NDA-sanitized ERP and PostgreSQL HA architecture combining the delivered AWS EC2 Odoo automation pipeline (GitHub Enterprise, AWS CLI, Bash, EC2 Snapshots, Ansible, WHM/cPanel CentOS 7, PostgreSQL S3 cron) and dual-site bare-metal Proxmox PostgreSQL HA (repmgr, Barman, BGP AS failover) with the clean-room Sovereign PostgreSQL DBaaS v3 and Pattern 1 isolated DB-per-store Odoo 17 retail model" width="920" height="698" loading="lazy">
+            <svg viewBox="0 0 920 698" role="img" aria-label="Unified NDA-sanitized ERP and PostgreSQL HA architecture combining the delivered AWS EC2 Odoo automation pipeline (GitHub Enterprise, AWS CLI, Bash, EC2 Snapshots, Ansible, WHM/cPanel CentOS 7, PostgreSQL S3 cron) and dual-site bare-metal Proxmox PostgreSQL HA (repmgr, Barman, BGP AS failover) with the clean-room Sovereign PostgreSQL DBaaS v3 and Pattern 1 isolated DB-per-store Odoo 17 retail model">
+  <defs>
+    <marker id="ink-arr-3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B4965"/>
+    </marker>
+    <marker id="ink-arr-3g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#245C45"/>
+    </marker>
+    <marker id="ink-arr-3r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8C3B19"/>
+    </marker>
+  </defs>
+
+  <!-- PART I: DELIVERED CLOUD ERP AUTOMATION [AS-BUILT · -50% SETUP] -->
+  <rect x="12" y="10" width="896" height="150" rx="4" fill="#FAF8F4" stroke="#1B4965" stroke-width="1.2"/>
+  <text x="24" y="28" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="8.8" font-weight="600">1. [AS-BUILT] DELIVERED CLOUD ERP AUTOMATION (VPS -&gt; AWS EC2 · NO TERRAFORM · -50% SETUP TIME)</text>
+
+  <rect x="24" y="38" width="158" height="110" rx="3" fill="#FFFFFF" stroke="#1B4965" stroke-width="1"/>
+  <text x="103" y="55" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="8.1" font-weight="600">1. GITHUB ENT.</text>
+  <text x="103" y="73" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.3" font-weight="600">Code &amp; Scripts</text>
+  <text x="103" y="90" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">Odoo ERP Modules</text>
+  <text x="103" y="104" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">AWS CLI + Bash</text>
+  <text x="103" y="118" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">Ansible Playbooks</text>
+  <text x="103" y="137" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.4" font-weight="600">Versioned Repo</text>
+
+  <rect x="202" y="38" width="158" height="110" rx="3" fill="#FDF5F0" stroke="#8C3B19" stroke-width="1.1"/>
+  <text x="281" y="55" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="8.1" font-weight="600">2. AWS CLI + BASH</text>
+  <text x="281" y="73" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.3" font-weight="600">EC2 Provisioning</text>
+  <text x="281" y="90" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">AWS Odoo Market</text>
+  <text x="281" y="104" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">EC2 Snapshots</text>
+  <text x="281" y="118" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">VPS -&gt; EC2 Cutover</text>
+  <text x="281" y="137" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="7.4" font-weight="600">-50% Setup Time</text>
+
+  <rect x="380" y="38" width="158" height="110" rx="3" fill="#FFFFFF" stroke="#1B4965" stroke-width="1"/>
+  <text x="459" y="55" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="8.1" font-weight="600">3. ANSIBLE + EC2</text>
+  <text x="459" y="73" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.3" font-weight="600">Odoo App Config</text>
+  <text x="459" y="90" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">Code Provisioning</text>
+  <text x="459" y="104" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">Custom Addons</text>
+  <text x="459" y="118" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">odoo.conf Setup</text>
+  <text x="459" y="137" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.4" font-weight="600">Idempotent CM</text>
+
+  <rect x="558" y="38" width="158" height="110" rx="3" fill="#FFFFFF" stroke="#1B4965" stroke-width="1"/>
+  <text x="637" y="55" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="8.1" font-weight="600">4. WHM / CPANEL</text>
+  <text x="637" y="73" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.3" font-weight="600">Domain Control</text>
+  <text x="637" y="90" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">CentOS 7 AMI</text>
+  <text x="637" y="104" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">AWS Marketplace</text>
+  <text x="637" y="118" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">DNS Zones &amp; SSL</text>
+  <text x="637" y="137" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.4" font-weight="600">Client Domains</text>
+
+  <rect x="736" y="38" width="160" height="110" rx="3" fill="#F2EFE9" stroke="#245C45" stroke-width="1.1"/>
+  <text x="816" y="55" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="8.1" font-weight="600">5. PG -&gt; S3 CRON</text>
+  <text x="816" y="73" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.3" font-weight="600">DB &amp; Backups</text>
+  <text x="816" y="90" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">PostgreSQL Tuning</text>
+  <text x="816" y="104" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">Scheduled Cron</text>
+  <text x="816" y="118" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">AWS CLI to S3</text>
+  <text x="816" y="137" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.4" font-weight="600">Data Integrity</text>
+
+  <line x1="182" y1="93" x2="200" y2="93" stroke="#1B4965" stroke-width="1.3" marker-end="url(#ink-arr-3)"/>
+  <line x1="360" y1="93" x2="378" y2="93" stroke="#1B4965" stroke-width="1.3" marker-end="url(#ink-arr-3)"/>
+  <line x1="538" y1="93" x2="556" y2="93" stroke="#1B4965" stroke-width="1.3" marker-end="url(#ink-arr-3)"/>
+  <line x1="716" y1="93" x2="734" y2="93" stroke="#1B4965" stroke-width="1.3" marker-end="url(#ink-arr-3)"/>
+
+  <!-- Subtle link from Band 1 into Band 2A Governance Constraint -->
+  <line x1="281" y1="160" x2="281" y2="178" stroke="#8C3B19" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#ink-arr-3r)"/>
+
+  <!-- PART II: GOVERNANCE CONSTRAINT + DUAL-SITE PG HA [AS-BUILT] -->
+  <rect x="12" y="180" width="444" height="164" rx="4" fill="#FAF8F4" stroke="#C6C0B4" stroke-width="1.2"/>
+  <text x="24" y="199" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="8.6" font-weight="600">2A. [CONSTRAINT] GOVERNANCE TRADE-OFF (NO TERRAFORM)</text>
+
+  <rect x="24" y="210" width="202" height="72" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1"/>
+  <text x="125" y="229" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.3" font-weight="600">Proposed Ideal (Deferred)</text>
+  <text x="125" y="246" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">Declarative Terraform IaC</text>
+  <text x="125" y="262" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="7.5" font-weight="600">Declined by CEO (2020)</text>
+
+  <rect x="242" y="210" width="202" height="72" rx="3" fill="#FFFFFF" stroke="#245C45" stroke-width="1.1"/>
+  <text x="343" y="229" text-anchor="middle" fill="#245C45" font-family="IBM Plex Sans, sans-serif" font-size="9.3" font-weight="600">Pragmatic Production Fit</text>
+  <text x="343" y="246" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">AWS CLI + Bash + Snapshots</text>
+  <text x="343" y="262" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.5" font-weight="600">WHM/cPanel + Ansible Odoo</text>
+
+  <rect x="24" y="292" width="420" height="40" rx="3" fill="#F2EFE9" stroke="#C6C0B4" stroke-width="1"/>
+  <text x="234" y="308" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.8" font-weight="600">ARCHITECTURAL TAKEAWAY</text>
+  <text x="234" y="323" text-anchor="middle" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="7.3">50% faster onboarding within CEO-approved AWS Marketplace tooling</text>
+
+  <!-- Right: Delivered Dual-Site Bare-Metal PG HA -->
+  <rect x="472" y="180" width="436" height="164" rx="4" fill="#FDF5F0" stroke="#8C3B19" stroke-width="1.2"/>
+  <text x="484" y="199" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="8.6" font-weight="600">2B. [AS-BUILT] DUAL-SITE ODOO F&amp;B POS PG HA (RPO = 0)</text>
+
+  <rect x="484" y="210" width="196" height="72" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1"/>
+  <text x="582" y="227" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.3" font-weight="600">Site A (Primary DC)</text>
+  <text x="582" y="242" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">Bare-Metal Proxmox VE</text>
+  <text x="582" y="256" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">HAProxy 1.8 + Keepalived</text>
+  <text x="582" y="270" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.5" font-weight="600">PG Master (repmgrd)</text>
+
+  <rect x="700" y="210" width="196" height="72" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1"/>
+  <text x="798" y="227" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.3" font-weight="600">Site B (Standby DC)</text>
+  <text x="798" y="242" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">Bare-Metal Proxmox VE</text>
+  <text x="798" y="256" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.5">repmgr Sync (0s Lag)</text>
+  <text x="798" y="270" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.5" font-weight="600">Barman WAL &amp; PITR</text>
+
+  <line x1="680" y1="246" x2="698" y2="246" stroke="#1B4965" stroke-width="1.3" marker-end="url(#ink-arr-3)"/>
+
+  <rect x="484" y="292" width="412" height="40" rx="3" fill="#FFFFFF" stroke="#8C3B19" stroke-width="0.9"/>
+  <text x="690" y="308" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="7.8" font-weight="600">MULTI-ISP BGP AS FAILOVER + AUTO-FAILOVER</text>
+  <text x="690" y="323" text-anchor="middle" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="7.3">Distinct ISP Vendors · repmgrd Promotion · Continuous Barman Recovery</text>
+
+  <!-- STRUCTURAL BRIDGE: AS-BUILT ERP & PG HA -> CLEAN-ROOM DBAAS V3 -->
+  <line x1="234" y1="344" x2="234" y2="380" stroke="#1B4965" stroke-width="1.5" stroke-dasharray="4,2" marker-end="url(#ink-arr-3)"/>
+  <rect x="94" y="352" width="280" height="17" rx="2" fill="#FFFFFF" stroke="#1B4965" stroke-width="0.9"/>
+  <text x="234" y="363.5" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.1" font-weight="600">Ansible Odoo CM -&gt; 6-Stage Day-0 Automation [REF]</text>
+
+  <line x1="690" y1="344" x2="690" y2="380" stroke="#8C3B19" stroke-width="1.6" stroke-dasharray="4,2" marker-end="url(#ink-arr-3r)"/>
+  <rect x="528" y="352" width="324" height="17" rx="2" fill="#FFFFFF" stroke="#8C3B19" stroke-width="0.9"/>
+  <text x="690" y="363.5" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="7.1" font-weight="600">Dual-Site Proxmox PG HA -&gt; Multi-ISP Swarm DBaaS v3 [REF]</text>
+
+  <!-- PART III: CLEAN-ROOM SOVEREIGN POSTGRESQL DBAAS V3 [REF] -->
+  <rect x="12" y="382" width="896" height="304" rx="5" fill="#FAF8F4" stroke="#1B4965" stroke-width="1.4" stroke-dasharray="6,3"/>
+  <text x="24" y="401" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="8.8" font-weight="600">3. [CLEAN-ROOM REF · ZERO CLIENT IP] SOVEREIGN POSTGRESQL DBAAS V3 + PATTERN 1 (NOT DEPLOYED TO HASHMICRO PROD)</text>
+
+  <!-- Left Column: Multi-ISP & Retail Puzzle -->
+  <rect x="24" y="412" width="214" height="260" rx="4" fill="#FDF5F0" stroke="#8C3B19" stroke-width="1.1"/>
+  <text x="36" y="431" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="8.1" font-weight="600">MULTI-ISP &amp; RETAIL PUZZLE</text>
+  <text x="36" y="451" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.5" font-weight="700">Sovereign Scale Constraints</text>
+  <text x="36" y="469" fill="#44403C" font-family="IBM Plex Sans, sans-serif" font-size="8.2">Dynamic ISP IPs break bare</text>
+  <text x="36" y="483" fill="#44403C" font-family="IBM Plex Sans, sans-serif" font-size="8.2">Swarm Raft; iptables creates</text>
+  <text x="36" y="497" fill="#44403C" font-family="IBM Plex Sans, sans-serif" font-size="8.2">entry SPOF; shared NFS risks</text>
+  <text x="36" y="511" fill="#44403C" font-family="IBM Plex Sans, sans-serif" font-size="8.2">Odoo filestore corruption.</text>
+
+  <rect x="34" y="525" width="194" height="58" rx="3" fill="#FFFFFF" stroke="#8C3B19" stroke-width="0.9"/>
+  <text x="131" y="542" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="7.5" font-weight="600">DATA INTEGRITY PRIORITY</text>
+  <text x="131" y="557" text-anchor="middle" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="7.1">Avoid multi-master POS sync</text>
+  <text x="131" y="570" text-anchor="middle" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="7.1">conflicts &amp; DBaaS paywalls.</text>
+
+  <rect x="34" y="594" width="194" height="64" rx="3" fill="#EAF1F6" stroke="#1B4965" stroke-width="0.9"/>
+  <text x="131" y="612" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.5" font-weight="600">NDA-SAFE CLEAN-ROOM</text>
+  <text x="131" y="628" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Mono, monospace" font-size="7.1">OpenVPN CCD + Swarm MTU 1300</text>
+  <text x="131" y="642" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Mono, monospace" font-size="7.1">Pattern 1 DB-per-Store + Ansible</text>
+
+  <line x1="238" y1="542" x2="262" y2="542" stroke="#1B4965" stroke-width="1.5" marker-end="url(#ink-arr-3)"/>
+
+  <!-- Right 2x2 Connected Sovereign DBaaS v3 Grid -->
+  <rect x="264" y="412" width="632" height="260" rx="4" fill="#F2EFE9" stroke="#1B4965" stroke-width="1.2"/>
+
+  <!-- Quadrant A -->
+  <rect x="276" y="424" width="290" height="106" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1"/>
+  <text x="288" y="442" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.9" font-weight="600">A. OPENVPN UNDERLAY &amp; SWARM MESH</text>
+  <text x="288" y="460" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.2" font-weight="600">PKI Hub-and-Spoke -&gt; Swarm tun0</text>
+  <text x="288" y="477" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.3">AES-256-GCM · tls-crypt · CCD 10.88.0.x</text>
+  <text x="288" y="492" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.3">Swarm advertise/data-path on tun0 (MTU 1300)</text>
+  <text x="288" y="509" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.3" font-weight="600">3+ Manager Raft Quorum · Zero iptables NAT</text>
+
+  <!-- Quadrant B -->
+  <rect x="592" y="424" width="292" height="106" rx="3" fill="#FFFFFF" stroke="#245C45" stroke-width="1.1"/>
+  <text x="604" y="442" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.9" font-weight="600">B. ROLE-AWARE DATA PLANE &amp; HA</text>
+  <text x="604" y="460" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.2" font-weight="600">HAProxy + PgBouncer + PG db1..dbN</text>
+  <text x="604" y="477" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.3">HAProxy :54322 RW / :54323 RO (Probe :9201)</text>
+  <text x="604" y="492" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.3">PgBouncer :6432 (session/tx) · 13+ Secrets</text>
+  <text x="604" y="509" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.3" font-weight="600">Ext. repmgrd + Barman PITR · restart: none</text>
+
+  <!-- Quadrant C -->
+  <rect x="276" y="554" width="290" height="106" rx="3" fill="#FFFFFF" stroke="#1B4965" stroke-width="1.1"/>
+  <text x="288" y="572" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.9" font-weight="600">C. PATTERN 1: ISOLATED DB-PER-STORE</text>
+  <text x="288" y="590" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.2" font-weight="600">Odoo 17 Retail POS (store1..storeN)</text>
+  <text x="288" y="607" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.3">Dedicated DB/Role (REVOKE ALL FROM PUBLIC)</text>
+  <text x="288" y="622" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.3">Isolated Local Filestore (Zero NFS Lock Risk)</text>
+  <text x="288" y="639" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.3" font-weight="600">Zero-Downtime add_store.yml + POS Offline Queue</text>
+
+  <!-- Quadrant D -->
+  <rect x="592" y="554" width="292" height="106" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1"/>
+  <text x="604" y="572" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.9" font-weight="600">D. DAY-0 ANSIBLE, PORTAL &amp; OBS SUITE</text>
+  <text x="604" y="590" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.2" font-weight="600">Self-Service DBaaS &amp; Full Telemetry</text>
+  <text x="604" y="607" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.3">bootstrap-1st-install.sh + 6-Stage Ansible</text>
+  <text x="604" y="622" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.3">Flask Control Plane (:8080) + pgAdmin (:5050)</text>
+  <text x="604" y="639" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.3" font-weight="600">Prom + Alertmanager (:9093) + Grafana + ELK</text>
+
+  <!-- Internal Connectors inside Sovereign DBaaS v3 -->
+  <line x1="566" y1="477" x2="590" y2="477" stroke="#1B4965" stroke-width="1.3" marker-end="url(#ink-arr-3)"/>
+  <line x1="421" y1="530" x2="421" y2="552" stroke="#1B4965" stroke-width="1.3" marker-end="url(#ink-arr-3)"/>
+  <text x="428" y="545" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="6.8" font-weight="600">Swarm Mesh</text>
+  <line x1="592" y1="607" x2="568" y2="607" stroke="#245C45" stroke-width="1.3" marker-end="url(#ink-arr-3g)"/>
+  <line x1="738" y1="554" x2="738" y2="532" stroke="#245C45" stroke-width="1.3" marker-end="url(#ink-arr-3g)"/>
+  <text x="745" y="545" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="6.8" font-weight="600">Ops &amp; Metrics</text>
+</svg>
           </div>
         </figure>
 
@@ -2866,7 +3869,81 @@
             <span>+40% RELEASE VELOCITY &middot; ELK GEO-TAG &amp; SENTRY &middot; DOMESTIC DC/DRC</span>
           </div>
           <div class="figure-body">
-            <img class="blueprint-svg" src="./assets/blueprints/fig-5-1-multifinance-hybrid-devops-elk.svg" data-svg-src="./assets/blueprints/fig-5-1-multifinance-hybrid-devops-elk.svg" alt="Multifinance hybrid cloud DevOps context with Jira, Trello, Bitbucket, containerized Jenkins and Docker, hybrid VPS HA with landing-page standard error suppression advisory, containerized ELK Stack with Geo-Tag monitoring, Sentry error tracking, and GCS non-PII artifact offload" width="920" height="304" loading="lazy">
+            <svg viewBox="0 0 920 304" role="img" aria-label="Multifinance hybrid cloud DevOps context with Jira, Trello, Bitbucket, containerized Jenkins and Docker, hybrid VPS HA with landing-page standard error suppression advisory, containerized ELK Stack with Geo-Tag monitoring, Sentry error tracking, and GCS non-PII artifact offload">
+  <defs>
+    <marker id="ink-arr-4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B4965"/>
+    </marker>
+    <marker id="ink-arr-4w" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#8C3B19"/>
+    </marker>
+  </defs>
+
+  <!-- Row 1: 4 Stages -->
+  <rect x="12" y="16" width="188" height="106" rx="4" fill="#FAF8F4" stroke="#1B4965" stroke-width="1.1"/>
+  <text x="106" y="36" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="8.6" font-weight="600">1. JIRA &amp; TRELLO</text>
+  <text x="106" y="57" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="10" font-weight="600">Change &amp; Issue Flow</text>
+  <text x="106" y="76" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="8">Tracked Release Tickets</text>
+  <text x="106" y="94" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="8">Audit Traceability</text>
+
+  <rect x="220" y="16" width="188" height="106" rx="4" fill="#FAF8F4" stroke="#1B4965" stroke-width="1.1"/>
+  <text x="314" y="36" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="8.6" font-weight="600">2. BITBUCKET SCM</text>
+  <text x="314" y="57" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="10" font-weight="600">Backend &amp; Android Repos</text>
+  <text x="314" y="76" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="8">Versioned Source Control</text>
+  <text x="314" y="94" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="8">CI Webhook Triggers</text>
+
+  <rect x="428" y="16" width="214" height="106" rx="4" fill="#F2EFE9" stroke="#245C45" stroke-width="1.2"/>
+  <text x="535" y="36" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="8.6" font-weight="600">3. JENKINS + DOCKER CI</text>
+  <text x="535" y="57" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="10" font-weight="600">Containerized Pipelines</text>
+  <text x="535" y="76" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="8">Repeatable Docker Builds</text>
+  <text x="535" y="97" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="8.1" font-weight="600">+40% Faster Release Cycles</text>
+
+  <rect x="662" y="16" width="246" height="106" rx="4" fill="#FDF5F0" stroke="#8C3B19" stroke-width="1.2"/>
+  <text x="785" y="36" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="8.6" font-weight="600">4. HYBRID &amp; VPS RUNTIME</text>
+  <text x="785" y="57" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="10" font-weight="600">HA Financial &amp; Landing Edge</text>
+  <text x="785" y="75" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.8">Hybrid Cloud + On-Prem VPS</text>
+  <text x="785" y="92" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="7.5" font-weight="600">Advised IT Ops: Mask Std Errors</text>
+  <text x="785" y="108" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="7.5">POJK 35/2018 · Zero Trace Leak</text>
+
+  <line x1="200" y1="69" x2="218" y2="69" stroke="#1B4965" stroke-width="1.3" marker-end="url(#ink-arr-4)"/>
+  <line x1="408" y1="69" x2="426" y2="69" stroke="#1B4965" stroke-width="1.3" marker-end="url(#ink-arr-4)"/>
+  <line x1="642" y1="69" x2="660" y2="69" stroke="#1B4965" stroke-width="1.3" marker-end="url(#ink-arr-4)"/>
+
+  <!-- Inter-Row Bridge Connectors -->
+  <!-- CI -> GCS Offload (clean vertical drop at x=596, clear of pill) -->
+  <line x1="596" y1="122" x2="596" y2="162" stroke="#1B4965" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#ink-arr-4)"/>
+  <!-- Runtime -> GCS Offload -->
+  <line x1="820" y1="122" x2="820" y2="162" stroke="#1B4965" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#ink-arr-4)"/>
+  <!-- ELK Geo-Tag Security Feedback -> Runtime / IT Ops -->
+  <path d="M 163 164 L 163 142 L 716 142 L 716 124" fill="none" stroke="#8C3B19" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#ink-arr-4w)"/>
+  <rect x="210" y="132" width="332" height="18" rx="3" fill="#FFFFFF" stroke="#8C3B19" stroke-width="0.9"/>
+  <text x="376" y="144" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="7.2" font-weight="600">ELK Geo-Tag Alert -&gt; Advised IT Ops: Suppress Landing-Page Errors</text>
+
+  <!-- Row 2: ELK + Sentry (Observability & Cyber Signals) + GCS Offload -->
+  <rect x="12" y="164" width="494" height="124" rx="4" fill="#FAF8F4" stroke="#C6C0B4" stroke-width="1.2"/>
+  <text x="24" y="184" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="8.6" font-weight="600">5. OBSERVABILITY &amp; ERROR TRACKING (ELK GEO-TAG + SENTRY)</text>
+
+  <rect x="24" y="196" width="278" height="78" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1"/>
+  <text x="163" y="216" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.6" font-weight="600">Containerized ELK Stack (Docker)</text>
+  <text x="163" y="233" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.8" font-weight="600">Geo-Tag / GeoIP Traffic Monitoring</text>
+  <text x="163" y="249" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.4">Hybrid Log Triage · Cyber Probe Detection</text>
+  <text x="163" y="264" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.4">Elasticsearch + Logstash + Kibana</text>
+
+  <rect x="312" y="196" width="182" height="78" rx="3" fill="#EAF1F6" stroke="#1B4965" stroke-width="1"/>
+  <text x="403" y="216" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="8.4" font-weight="600">SENTRY</text>
+  <text x="403" y="233" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.2" font-weight="600">App Error Tracking</text>
+  <text x="403" y="249" text-anchor="middle" fill="#44403C" font-family="IBM Plex Mono, monospace" font-size="7.4">Stack Trace &amp; Exception</text>
+  <text x="403" y="264" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.4" font-weight="600">Faster Triage · Low MTTR</text>
+
+  <rect x="524" y="164" width="384" height="124" rx="4" fill="#F2EFE9" stroke="#C6C0B4" stroke-width="1.2"/>
+  <text x="536" y="184" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="8.6" font-weight="600">6. GOOGLE CLOUD STORAGE OFFLOAD</text>
+  <rect x="536" y="196" width="360" height="78" rx="3" fill="#FFFFFF" stroke="#1B4965" stroke-width="1"/>
+  <text x="716" y="218" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.8" font-weight="600">Non-PII Build Artifacts &amp; Log Archives</text>
+  <text x="716" y="237" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.9">Protects On-Prem VPS Disk Headroom</text>
+  <text x="716" y="256" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="7.7" font-weight="600">Raw Customer Financial Data Kept Domestic</text>
+
+  <line x1="506" y1="235" x2="522" y2="235" stroke="#1B4965" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#ink-arr-4)"/>
+</svg>
           </div>
         </figure>
 
@@ -2944,7 +4021,50 @@
             <span>1m 54s BENCHMARK &middot; ZERO EMPLOYER IP &middot; NDA-SAFE</span>
           </div>
           <div class="figure-body">
-            <img class="blueprint-svg" src="./assets/blueprints/fig-6-1-ztp-parallel-dag-bast.svg" data-svg-src="./assets/blueprints/fig-6-1-ztp-parallel-dag-bast.svg" alt="Clean-room Zero-Touch Provisioning parallel DAG pipeline generating immutable BAST-WorkOrder.json in 1 minute 54 seconds" width="920" height="205" loading="lazy">
+            <svg viewBox="0 0 920 205" role="img" aria-label="Clean-room Zero-Touch Provisioning parallel DAG pipeline generating immutable BAST-WorkOrder.json in 1 minute 54 seconds">
+  <defs>
+    <marker id="ink-arr-5" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B4965"/>
+    </marker>
+  </defs>
+  <rect x="12" y="14" width="188" height="176" rx="4" fill="#FAF8F4" stroke="#1B4965" stroke-width="1.2"/>
+  <text x="106" y="34" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="8.6" font-weight="600">1. ORDER INTAKE</text>
+  <text x="106" y="58" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.8" font-weight="600">Synthetic Work Order</text>
+  <text x="106" y="80" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.8">Clean-Room Input Schema</text>
+  <text x="106" y="98" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.8">Zero Employer Data</text>
+  <text x="106" y="122" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.8" font-weight="600">Deterministic Trigger</text>
+
+  <!-- Parallel DAG Stage -->
+  <rect x="224" y="14" width="444" height="176" rx="4" fill="#F2EFE9" stroke="#245C45" stroke-width="1.2"/>
+  <text x="238" y="34" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="8.8" font-weight="600">2. PARALLEL DAG VERIFICATION TRACKS (1m 54s TOTAL BENCHMARK)</text>
+
+  <rect x="238" y="46" width="200" height="58" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1"/>
+  <text x="338" y="66" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.4" font-weight="600">Optical &amp; GIS Gate</text>
+  <text x="338" y="82" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.6">ODN Budget (&lt;= -24 dBm)</text>
+  <text x="338" y="95" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.6">Physical-Logical Coordinate Sync</text>
+
+  <rect x="454" y="46" width="200" height="58" rx="3" fill="#FFFFFF" stroke="#1C1B19" stroke-width="1"/>
+  <text x="554" y="66" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.4" font-weight="600">Service Profile Gate</text>
+  <text x="554" y="82" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.6">Triple-Play Policy Validation</text>
+  <text x="554" y="95" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.6">HSI / VoBB / IPTV Parameters</text>
+
+  <rect x="238" y="118" width="416" height="58" rx="3" fill="#FFFFFF" stroke="#245C45" stroke-width="1.1"/>
+  <text x="446" y="138" text-anchor="middle" fill="#245C45" font-family="IBM Plex Sans, sans-serif" font-size="9.4" font-weight="600">Quantitative FMEA / FTA Risk Guardrail</text>
+  <text x="446" y="154" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.6">Blocks incomplete fulfillment before capital asset handover (IEC 61025 / IEC 60812)</text>
+  <text x="446" y="168" text-anchor="middle" fill="#1B4965" font-family="IBM Plex Mono, monospace" font-size="7.6">Quantitative IEC 61025 FTA &amp; IEC 60812 FMEA Risk Thresholds</text>
+
+  <!-- Immutable Output -->
+  <rect x="692" y="14" width="216" height="176" rx="4" fill="#FDF5F0" stroke="#8C3B19" stroke-width="1.2"/>
+  <text x="800" y="34" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="8.6" font-weight="600">3. IMMUTABLE AUDIT OUTPUT</text>
+  <text x="800" y="60" text-anchor="middle" fill="#1C1B19" font-family="IBM Plex Sans, sans-serif" font-size="9.8" font-weight="600">BAST-WorkOrder.json</text>
+  <text x="800" y="82" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.8">Machine-Verifiable Artifact</text>
+  <text x="800" y="100" text-anchor="middle" fill="#6B6660" font-family="IBM Plex Mono, monospace" font-size="7.8">Zero Asset Discrepancy Model</text>
+  <text x="800" y="126" text-anchor="middle" fill="#8C3B19" font-family="IBM Plex Mono, monospace" font-size="8" font-weight="600">Spec: Carrier-Grade_ZTP</text>
+  <text x="800" y="142" text-anchor="middle" fill="#245C45" font-family="IBM Plex Mono, monospace" font-size="7.8" font-weight="600">100% Independent IP</text>
+
+  <line x1="200" y1="102" x2="222" y2="102" stroke="#1B4965" stroke-width="1.3" marker-end="url(#ink-arr-5)"/>
+  <line x1="668" y1="102" x2="690" y2="102" stroke="#1B4965" stroke-width="1.3" marker-end="url(#ink-arr-5)"/>
+</svg>
           </div>
         </figure>
 
@@ -3832,32 +4952,7 @@
     syncThemeUI();
     if (typeof syncMethodUI === 'function') syncMethodUI();
   }
-
-  // Progressive inline hydration for external unified blueprint SVGs (native Dark Mode + Google Fonts on HTTP/HTTPS; graceful <img> fallback on file://)
-  function hydrateBlueprintSvgs() {
-    if (window.location.protocol === 'file:' || typeof window.fetch !== 'function' || typeof window.DOMParser !== 'function') return;
-    document.querySelectorAll('img.blueprint-svg[data-svg-src]').forEach(function(img) {
-      var src = img.getAttribute('data-svg-src');
-      var alt = img.getAttribute('alt') || '';
-      if (!src) return;
-      fetch(src).then(function(res) {
-        if (!res.ok) throw new Error('HTTP ' + res.status);
-        return res.text();
-      }).then(function(svgText) {
-        var doc = new DOMParser().parseFromString(svgText, 'image/svg+xml');
-        var svg = doc.documentElement;
-        if (!svg || svg.nodeName.toLowerCase() !== 'svg' || doc.querySelector('parsererror')) return;
-        if (!svg.getAttribute('role')) svg.setAttribute('role', 'img');
-        if (!svg.getAttribute('aria-label') && alt) svg.setAttribute('aria-label', alt);
-        img.replaceWith(document.importNode(svg, true));
-      }).catch(function() {
-        // Keep <img> fallback intact on network/CORS errors
-      });
-    });
-  }
-
   document.addEventListener('DOMContentLoaded', function() {
-    hydrateBlueprintSvgs();
     syncThemeUI();
     setLang(currentLang);
   });
