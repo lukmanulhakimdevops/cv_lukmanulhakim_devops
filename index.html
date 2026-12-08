@@ -833,6 +833,75 @@
       min-width: 720px;
       height: auto;
     }
+    .figure-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px 12px;
+      padding: 6px 16px;
+      background: var(--bg);
+      border-bottom: 1px solid var(--rule);
+      font-family: var(--mono);
+      font-size: 0.7rem;
+      color: var(--muted);
+    }
+    .figure-zoom-hint {
+      letter-spacing: 0.02em;
+    }
+    .figure-zoom-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-left: auto;
+    }
+    .figure-zoom-controls button {
+      appearance: none;
+      background: var(--paper);
+      border: 1px solid var(--rule-strong);
+      color: var(--ink);
+      font-family: var(--mono);
+      font-size: 0.74rem;
+      font-weight: 600;
+      min-width: 28px;
+      height: 26px;
+      padding: 0 8px;
+      border-radius: 3px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease, opacity 0.15s ease;
+    }
+    .figure-zoom-controls button:hover:not(:disabled) {
+      border-color: var(--accent);
+      background: var(--accent);
+      color: #FAF8F4;
+    }
+    [data-theme="dark"] .figure-zoom-controls button:hover:not(:disabled) {
+      color: #0D141A;
+    }
+    .figure-zoom-controls button:disabled {
+      opacity: 0.42;
+      cursor: not-allowed;
+    }
+    .figure-zoom-pct {
+      min-width: 44px;
+      text-align: center;
+      font-weight: 600;
+      color: var(--ink-soft);
+      font-size: 0.71rem;
+      user-select: none;
+    }
+    .figure-body.is-zoomed-in {
+      overflow: auto;
+      max-height: 78vh;
+      cursor: grab;
+    }
+    .figure-body.is-panning {
+      cursor: grabbing;
+      user-select: none;
+    }
 
     /* Clean Editorial Tables */
     .table-wrap {
@@ -1729,7 +1798,9 @@
         --rule: #cccccc; --rule-strong: #999999; --accent: #1B4965;
       }
       .ctrl-group, .scroll-dock { display: none !important; }
-      header.site-header, .actions, .note-tabs, .map-controls, .video-wrap { display: none !important; }
+      header.site-header, .actions, .note-tabs, .map-controls, .figure-toolbar, .video-wrap { display: none !important; }
+      .figure-body { max-height: none !important; overflow: visible !important; }
+      .figure-body svg { width: 100% !important; min-width: 0 !important; }
       body { background: #fff; color: #000; }
       .method-panel { display: block !important; page-break-inside: avoid; }
       .method-mode-btn { display: none !important; }
@@ -4842,6 +4913,184 @@
     });
   }
 
+  // Interactive Zoom In (+) / Zoom Out (-) / Reset & Drag-to-Pan for all SVG Blueprint Figures
+  var blueprintZoomInstances = [];
+
+  function syncBlueprintZoomUI() {
+    var hintDefault = currentLang === 'id'
+      ? 'Blueprint Interaktif · Klik + / - untuk perbesar/perkecil'
+      : (currentLang === 'ja'
+        ? 'インタラクティブ図 · + / - で拡大・縮小'
+        : 'Interactive Blueprint · Use + / - to zoom');
+    var hintPan = currentLang === 'id'
+      ? 'Diperbesar · Seret diagram untuk menggeser (Ctrl + scroll didukung)'
+      : (currentLang === 'ja'
+        ? '拡大中 · ドラッグで移動できます (Ctrl + スクロール対応)'
+        : 'Zoomed · Drag to pan (Ctrl + wheel supported)');
+    var lblIn = currentLang === 'id' ? 'Perbesar blueprint' : (currentLang === 'ja' ? '拡大' : 'Zoom in blueprint');
+    var lblOut = currentLang === 'id' ? 'Perkecil blueprint' : (currentLang === 'ja' ? '縮小' : 'Zoom out blueprint');
+    var lblReset = currentLang === 'id' ? 'Reset' : (currentLang === 'ja' ? 'リセット' : 'Reset');
+
+    blueprintZoomInstances.forEach(function(inst) {
+      inst.btnIn.setAttribute('aria-label', lblIn);
+      inst.btnIn.title = lblIn + ' (+)';
+      inst.btnOut.setAttribute('aria-label', lblOut);
+      inst.btnOut.title = lblOut + ' (-)';
+      inst.btnReset.textContent = lblReset;
+      inst.btnReset.setAttribute('aria-label', lblReset + ' (100%)');
+      inst.hintEl.textContent = inst.scale > 1 ? hintPan : hintDefault;
+    });
+  }
+
+  function initBlueprintZoom() {
+    var bodies = document.querySelectorAll('.figure-frame .figure-body');
+    bodies.forEach(function(body) {
+      var svg = body.querySelector('svg');
+      if (!svg || body.getAttribute('data-zoom-init') === '1') return;
+      body.setAttribute('data-zoom-init', '1');
+
+      var toolbar = document.createElement('div');
+      toolbar.className = 'figure-toolbar';
+      toolbar.setAttribute('role', 'toolbar');
+      toolbar.setAttribute('aria-label', 'Blueprint zoom controls');
+
+      var hintEl = document.createElement('span');
+      hintEl.className = 'figure-zoom-hint';
+
+      var controls = document.createElement('div');
+      controls.className = 'figure-zoom-controls';
+
+      var btnOut = document.createElement('button');
+      btnOut.type = 'button';
+      btnOut.textContent = '−';
+
+      var pctEl = document.createElement('span');
+      pctEl.className = 'figure-zoom-pct';
+      pctEl.textContent = '100%';
+
+      var btnIn = document.createElement('button');
+      btnIn.type = 'button';
+      btnIn.textContent = '+';
+
+      var btnReset = document.createElement('button');
+      btnReset.type = 'button';
+      btnReset.textContent = 'Reset';
+      btnReset.disabled = true;
+
+      controls.appendChild(btnOut);
+      controls.appendChild(pctEl);
+      controls.appendChild(btnIn);
+      controls.appendChild(btnReset);
+      toolbar.appendChild(hintEl);
+      toolbar.appendChild(controls);
+
+      body.parentNode.insertBefore(toolbar, body);
+
+      var inst = {
+        body: body,
+        svg: svg,
+        hintEl: hintEl,
+        pctEl: pctEl,
+        btnIn: btnIn,
+        btnOut: btnOut,
+        btnReset: btnReset,
+        scale: 1,
+        baseWidth: 0,
+        minScale: 0.6,
+        maxScale: 3.0,
+        step: 0.2,
+        dragging: false,
+        startX: 0,
+        startY: 0,
+        startSL: 0,
+        startST: 0
+      };
+
+      function applyZoom(nextScale) {
+        var clamped = Math.max(inst.minScale, Math.min(inst.maxScale, +nextScale.toFixed(2)));
+        if (Math.abs(clamped - 1) < 0.01) clamped = 1;
+
+        var prevScale = inst.scale;
+        if (prevScale === 1 && clamped !== 1) {
+          var rectW = svg.getBoundingClientRect().width;
+          var innerW = Math.max(0, body.clientWidth - 32);
+          inst.baseWidth = rectW > 100 ? rectW : Math.max(innerW, 720);
+        }
+
+        // Keep center point steady when zooming
+        var centerRatioX = body.scrollWidth > 0 ? (body.scrollLeft + body.clientWidth / 2) / body.scrollWidth : 0.5;
+        var centerRatioY = body.scrollHeight > 0 ? (body.scrollTop + body.clientHeight / 2) / body.scrollHeight : 0.5;
+
+        inst.scale = clamped;
+
+        if (clamped === 1) {
+          svg.style.width = '';
+          svg.style.minWidth = '';
+          svg.style.margin = '';
+          body.classList.remove('is-zoomed-in');
+          body.scrollLeft = 0;
+          body.scrollTop = 0;
+          inst.baseWidth = 0;
+        } else {
+          var baseW = inst.baseWidth || Math.max(body.clientWidth - 32, 720);
+          var targetW = Math.round(baseW * clamped);
+          svg.style.width = targetW + 'px';
+          svg.style.minWidth = (clamped > 1 ? targetW : 0) + 'px';
+          svg.style.margin = clamped < 1 ? '0 auto' : '';
+          body.classList.toggle('is-zoomed-in', clamped > 1);
+
+          if (clamped > 1) {
+            body.scrollLeft = Math.max(0, Math.round(centerRatioX * body.scrollWidth - body.clientWidth / 2));
+            body.scrollTop = Math.max(0, Math.round(centerRatioY * body.scrollHeight - body.clientHeight / 2));
+          }
+        }
+
+        pctEl.textContent = Math.round(clamped * 100) + '%';
+        btnIn.disabled = clamped >= inst.maxScale;
+        btnOut.disabled = clamped <= inst.minScale;
+        btnReset.disabled = clamped === 1;
+        syncBlueprintZoomUI();
+      }
+
+      btnIn.addEventListener('click', function() { applyZoom(inst.scale + inst.step); });
+      btnOut.addEventListener('click', function() { applyZoom(inst.scale - inst.step); });
+      btnReset.addEventListener('click', function() { applyZoom(1); });
+
+      // Ctrl / Cmd + Wheel zoom support
+      body.addEventListener('wheel', function(e) {
+        if (!e.ctrlKey && !e.metaKey) return;
+        e.preventDefault();
+        applyZoom(inst.scale + (e.deltaY < 0 ? inst.step : -inst.step));
+      }, { passive: false });
+
+      // Drag-to-pan when zoomed in
+      body.addEventListener('mousedown', function(e) {
+        if (inst.scale <= 1 || e.button !== 0) return;
+        e.preventDefault();
+        inst.dragging = true;
+        inst.startX = e.clientX;
+        inst.startY = e.clientY;
+        inst.startSL = body.scrollLeft;
+        inst.startST = body.scrollTop;
+        body.classList.add('is-panning');
+      });
+      window.addEventListener('mousemove', function(e) {
+        if (!inst.dragging) return;
+        body.scrollLeft = inst.startSL - (e.clientX - inst.startX);
+        body.scrollTop = inst.startST - (e.clientY - inst.startY);
+      });
+      window.addEventListener('mouseup', function() {
+        if (!inst.dragging) return;
+        inst.dragging = false;
+        body.classList.remove('is-panning');
+      });
+
+      blueprintZoomInstances.push(inst);
+    });
+    syncBlueprintZoomUI();
+  }
+  document.addEventListener('DOMContentLoaded', initBlueprintZoom);
+
   // Quick scroll shortcuts (Top & Bottom) + passive edge-state indicator + Alt+Up/Down keys
   function scrollToTop() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -4951,6 +5200,7 @@
     document.title = PAGE_TITLES[currentLang] || PAGE_TITLES.en;
     syncThemeUI();
     if (typeof syncMethodUI === 'function') syncMethodUI();
+    if (typeof syncBlueprintZoomUI === 'function') syncBlueprintZoomUI();
   }
   document.addEventListener('DOMContentLoaded', function() {
     syncThemeUI();
